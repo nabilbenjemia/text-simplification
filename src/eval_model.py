@@ -1,0 +1,145 @@
+import numpy as np
+import ast 
+from evaluate import load
+from bert_score import score as bert_score
+from inference import simplify
+import os
+from datetime import datetime
+import pandas as pd
+import time
+
+BASE_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+
+sari = load("sari")
+bleu = load("bleu")
+
+def evaluate_model(tokenizer, model, model_name, model_type, df, device="cpu", max_samples=None):
+    
+    model.eval()
+
+    if max_samples:
+        df = df.head(max_samples)
+
+    predictions = []
+    prediction_rows = []
+    references = []
+    sources = []
+
+    start_time = time.time()
+    
+    # -------------------------
+    # build dataset FIRST
+    # -------------------------
+    for i in range(len(df)): 
+        input_sentence = df.iloc[i]["complex"]
+
+        raw_ref = ast.literal_eval(df.iloc[i]["simple"])
+        if isinstance(raw_ref, list):
+            reference = raw_ref[0] if len(raw_ref) > 0 else None
+        else:
+            reference = raw_ref
+
+        if not reference:
+            continue
+
+        output = simplify(input_sentence, tokenizer, model, model_type)
+
+        sources.append(input_sentence)
+        predictions.append(output)
+        references.append(reference)
+
+        prediction_rows.append({
+            "pair_id": df.iloc[i]["pair_id"],
+            "para_id": df.iloc[i]["para_id"],
+            "sent_id": df.iloc[i]["sent_id"],
+            "prediction": output
+        })
+
+    predictions_dir = os.path.join(BASE_DIR, "results", "predictions")
+    os.makedirs(predictions_dir, exist_ok=True)
+
+    safe_model_name = model_name.replace("/", "_")
+
+    predictions_csv = os.path.join(
+        predictions_dir,
+        f"{safe_model_name}_predictions.csv"
+    )
+
+    pd.DataFrame(prediction_rows).to_csv(
+        predictions_csv,
+        index=False
+    )
+
+    print(f"Predictions saved to: {predictions_csv}")
+
+
+    # -------------------------
+    # SARI (BATCH - FIXED)
+    # -------------------------
+    sari_result = sari.compute(
+        predictions=predictions,
+        sources=sources,
+        references=[[r] for r in references]
+    )
+    sari_score = sari_result["sari"]
+
+    # -------------------------
+    # BLEU (BATCH - FIXED)
+    # -------------------------
+    bleu_result = bleu.compute(
+        predictions=predictions,
+        references=[[r] for r in references]
+    )
+    bleu_score = bleu_result["bleu"]
+
+    # -------------------------
+    # BERTScore (CLEAN)
+    # -------------------------
+    P, R, F1 = bert_score(
+        predictions,
+        references,
+        lang="en",
+        device=device
+    )
+
+    results = {
+        "sari": float(sari_score),
+        "bleu": float(bleu_score),
+        "bertscore": float(F1.mean().item())
+    }
+
+    num_samples = len(predictions)
+    
+    end_time = time.time()
+    elapsed_time = end_time - start_time
+    
+    print("\n===== FINAL RESULTS =====")
+    print(results)
+    print(f"Samples evaluated: {num_samples}")
+    print(f"Elapsed time: {elapsed_time:.2f} seconds")
+
+    # -------------------------
+    # SAVE RESULTS
+    # -------------------------
+    os.makedirs(os.path.join(BASE_DIR, "results"), exist_ok=True)
+
+    row = {
+        "model": model_name,
+        "sari": results["sari"],
+        "bleu": results["bleu"],
+        "bertscore": results["bertscore"],
+        "num_samples": len(df),
+        "timestamp": datetime.now().isoformat()
+    }
+
+    csv_path = os.path.join(BASE_DIR, "results", "summary.csv")
+
+    if os.path.exists(csv_path):
+        df_summary = pd.read_csv(csv_path)
+        df_summary = pd.concat([df_summary, pd.DataFrame([row])], ignore_index=True)
+    else:
+        df_summary = pd.DataFrame([row])
+
+    df_summary.to_csv(csv_path, index=False)
+
+    return results
