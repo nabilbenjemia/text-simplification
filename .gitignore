@@ -2,3 +2,4 @@ src/__pycache__
 archive/
 .venv/
 .hf_cache/
+logs/old/*

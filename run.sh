@@ -1,0 +1,29 @@
+#!/bin/bash
+#SBATCH --partition=lrz-hgx-h100-94x4 
+#SBATCH --gres=gpu:1
+#SBATCH --cpus-per-task=8
+#SBATCH --mem=32G
+#SBATCH --time=02:00:00
+#SBATCH --output=logs/%x_%j.out
+
+set -e
+
+cd "$SLURM_SUBMIT_DIR"
+
+mkdir -p logs
+
+MODEL_NAME="$1"
+
+if [ -z "$MODEL_NAME" ]; then
+    echo "Usage: sbatch run.sh <model_name>"
+    exit 1
+fi
+
+echo "🚀 Running model: $MODEL_NAME"
+
+export HF_HOME="$SLURM_SUBMIT_DIR/.hf_cache/$SLURM_JOB_ID"
+export TRANSFORMERS_CACHE="$HF_HOME"
+
+source "$SLURM_SUBMIT_DIR/.venv/bin/activate"
+
+python src/run_model.py "$MODEL_NAME"
