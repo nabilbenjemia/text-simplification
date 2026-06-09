@@ -34,6 +34,10 @@ def simplify(text, tokenizer, model, model_type):
 
         Rules:
         - Output ONLY the simplified sentence
+        - No labels
+        - No prefixes
+        - No explanations
+        - No formatting
         - Do NOT explain
         - Do NOT add commentary
         - Do NOT repeat the instruction
@@ -41,22 +45,22 @@ def simplify(text, tokenizer, model, model_type):
         ---
         
         Example1:
-        Input Sentence: One of the three studies included participants with 'neurodegenerative diseases', with MS people being a subset of the randomised population.
-        Simplified Sentence: The third study (Ne-PAL) included participants with MS and other neurodegenerative diseases.
+        Input: One of the three studies included participants with 'neurodegenerative diseases', with MS people being a subset of the randomised population.
+        Output: The third study (Ne-PAL) included participants with MS and other neurodegenerative diseases.
         
         Example2:
-        Input Sentence: Resuscitation with a nasal interface in the DR, compared with a face mask, may have little to no effect on the incidence of air leaks (RR 1.09, 95% CI 0.85 to 1.09; 2 studies, 507 infants; low-certainty evidence), or the need for supplemental oxygen at 36 weeks' corrected gestational age (RR 1.06, 95% CI 0.8 to 1.40; 2 studies, 507 infants; low-certainty evidence).
-        Simplified Sentence: Using a nasal interface may have little to no effect on the rate of lung complications (e.g. chronic lung disease, or air leaks).
+        Input: Resuscitation with a nasal interface in the DR, compared with a face mask, may have little to no effect on the incidence of air leaks (RR 1.09, 95% CI 0.85 to 1.09; 2 studies, 507 infants; low-certainty evidence), or the need for supplemental oxygen at 36 weeks' corrected gestational age (RR 1.06, 95% CI 0.8 to 1.40; 2 studies, 507 infants; low-certainty evidence).
+        Output: Using a nasal interface may have little to no effect on the rate of lung complications (e.g. chronic lung disease, or air leaks).
         
         Example3:
-        Input Sentence: Large RCTs with a double-blind, parallel-group design are required to determine the efficacy and tolerability of treatment for epilepsy in people with Alzheimer's disease.
-        Simplified Sentence: Large randomized controlled trials are required to determine how effective and well tolerated treatments are for epilepsy in people with Alzheimer's disease.
+        Input: Large RCTs with a double-blind, parallel-group design are required to determine the efficacy and tolerability of treatment for epilepsy in people with Alzheimer's disease.
+        Output: Large randomized controlled trials are required to determine how effective and well tolerated treatments are for epilepsy in people with Alzheimer's disease.
         
         ----
 
         Now simplify:
-        Input Sentence: {text}
-        Simplified Sentence:
+        Input: {text}
+        Output:
         """
         messages = [
             {"role": "user", "content": prompt}
