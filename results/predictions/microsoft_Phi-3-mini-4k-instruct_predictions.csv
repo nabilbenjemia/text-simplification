@@ -1,0 +1,700 @@
+pair_id,para_id,sent_id,prediction
+CD001096,0,1,"Computer reminders improved process adherence by 4.2% across all outcomes, 3.3% for medication ordering, 3.8% for vaccinations, and 3.8% for test ordering."
+CD001096,1,3,Intervention patients saw a median improvement of 2.5% (range: 1.3% to 4.2%).
+CD001096,2,6,"A few interventions had bigger effects, but no specific reminders or contextual features were significantly linked to the size of the effects."
+CD001096,2,7,Further research needs to find consistent design and contextual factors that lead to better provider behavior with computer reminders.
+CD006466,0,1,"The oral anticoagulant was a vitamin K antagonist in six trials, and a direct oral anticoagulant in four trials (three used apixaban, one used rivaroxaban)."
+CD006466,1,3,"Compared to no treatment, vitamin K antagonists probably slightly reduce death rates at six months (22 fewer per 1000, with a range of 72 fewer to 41 more) and at 12 months (29 fewer per 1000, with a range of 75 fewer to 17 more)."
+CD006466,2,6,"Compared to no prophylaxis, at three to six months, direct oral anticoagulants probably reduce mortality slightly, reduce the risk of pulmonary embolism slightly, and probably reduce symptomatic DVT slightly. They probably do not increase major bleeding and may increase minor bleeding."
+CD003416,0,0,We included 17 randomized controlled trials (RCTs) in the review (2505 women).
+CD003416,2,5,Repeated single embryo transfer was compared with double embryo transfer in four studies.
+CD003416,2,8,A woman with a 42% chance of pregnancy after one DET cycle has a 34-46% chance after a second cycle.
+CD003416,2,12,Output: There may be no significant difference in miscarriage rates between the groups.
+CD003416,3,13,Single embryo transfer in one cycle was compared with multiple embryo transfer in one cycle in 13 studies.
+CD003416,4,15,A woman with a 46% chance of having a baby after one DET cycle has a 27% to 35% chance after one SET cycle.
+CD003416,4,17,A woman with a 15% chance of having twins after one DET cycle has a 2% to 4% chance after one SET cycle.
+CD003416,4,19,Output: There may be no significant difference in miscarriage rates between the groups.
+CD001912,0,0,We included four studies with 401 randomized participants aged zero to seven years at the start; one study is still going.
+CD001912,0,1,"Older studies had more bias, especially because they weren't blinded and had incomplete data, compared to newer studies."
+CD001912,0,2,"We considered the latest study to be mostly unbiased, but we were unsure how the per protocol analysis affected the results."
+CD001912,1,8,The studies reviewed were too short to determine long-term effects of prevention.
+CD001912,2,9,Early use of antibiotics may reduce the number of children with Staphylococcus aureus infections.
+CD001912,2,11,Further research may determine if the increase in CF children with Pseudomonas aeruginosa after four to six years of prevention is due to chance and if the type of antibiotic or length of treatment affects this.
+CD011054,0,1,We included 28 publications reporting on 24 studies.
+CD011054,0,3,The risks did not clearly differ by progestagen generation or type.
+CD011054,0,4,Higher estrogen doses appeared to increase the risk of heart attacks and strokes.
+CD011054,1,5,Women using COCs had a 1.6 times higher risk of heart attack or stroke.
+CD011054,1,7,"Combined with other studies, the COC pill with levonorgestrel and 30 µg of estrogen appears to be the safest oral contraceptive."
+CD010306,1,2,A study with 961 teachers in eight schools compared a task-based change intervention and stress management training to no intervention.
+CD010306,2,4,Two studies compared teacher training with school-wide coaching to no intervention.
+CD010306,2,5,A study with 59 teachers in 43 schools found no significant effects on job-related anxiety or depression after 2 years.
+CD010306,2,6,The other study with 77 teachers in 18 schools found no significant effects on burnout or emotional regulation after six months.
+CD010306,3,7,"A study with 1102 teachers in 34 schools compared a multi-component intervention with performance bonuses, job promotion opportunities, and mentoring support to a similar group of 300 schools."
+CD010306,3,9,"The authors reported results from one group out of four, showing a high risk of bias."
+CD010306,4,10,Organisational changes improve teacher wellbeing and retention.
+CD010306,4,11,Further evaluation of teacher wellbeing interventions is needed.
+CD010306,4,12,Studies should use a cluster-randomised design and have large sample sizes.
+CD010525,0,1,Two studies with 288 participants met the review criteria.
+CD010525,1,2,Unfractionated heparin vs low molecular weight heparin showed no difference in preventing DVT.
+CD010525,1,3,No bleeding events in either group.
+CD010525,1,6,"The study did not report how participants were chosen, so it's unclear if there was bias."
+CD010525,2,7,"Heparin compared to placebo showed no benefit in preventing PE (OR 0.84, 95% CI 0.35 to 2.01; 134 participants; low-certainty evidence)."
+CD010525,2,10,"Bleeding was rare in both treatment groups, but specific data wasn't provided (low-certainty evidence)."
+CD010525,3,14,No study examined mechanical prophylaxis.
+CD010525,4,16,"Only two studies were included in this review, each comparing different treatments, so we can't conclude which treatment is best for preventing blood clots in people having a lower limb amputation."
+CD010525,4,17,"Large, well-designed studies are needed."
+CD010283,0,0,Seven trials included data on 472 children with asthma admitted to paediatric wards.
+CD010283,0,6,"No significant differences were found in secondary outcomes such as the need for additional asthma treatment, time to use short-acting asthma medication, asthma severity scores, lung function, and overall withdrawals."
+CD010283,1,7,Adding nebulised anticholinergics to short-acting β2-agonists did not shorten hospital stays or improve therapy response in children with acute asthma.
+CD010283,1,9,No conclusion can be drawn about treatments for children with possible lung problems without ICU trials.
+CD010283,1,10,Healthcare practitioners should avoid using anticholinergics in children hospitalized for acute asthma.
+CD013879,0,0,We included 220 studies.
+CD013879,0,1,"Most studies came from China (47.7%) or the USA (20.9%), and 9.5% were from Italy."
+CD013879,2,5,"Hospitalized COVID-19 patients often have heart and metabolic health issues, and many experience heart problems."
+CD013879,2,6,We plan to update this review and conduct a formal meta-analysis of outcomes from high-certainty studies.
+CD006005,0,0,Four trials with 136 participants were included.
+CD006005,0,1,Two trials compared lamivudine alone versus HBIg alone.
+CD006005,0,4,No significant differences were found in any comparisons and outcomes.
+CD006005,1,7,This review found no clear evidence from trials on treating chronic HBV after liver transplantation to prevent HBV recurrence.
+CD006005,1,8,"Large clinical trials are needed to compare long-term combination treatment with monotherapy, including new antiviral drugs."
+CD001775,0,0,Two trials were identified that involved 119 people.
+CD001775,0,4,"Both trials showed some positive effects of Ginkgo biloba on vision, but the results couldn't be combined."
+CD001775,0,5,"Adverse effects and quality of life for people with AMD were not reported.
+
+Output: No adverse effects or quality of life reports for AMD patients."
+CD001775,1,6,People with AMD have not been shown by research to benefit from Ginkgo biloba for disease prevention.
+CD001775,1,9,Larger and longer trials are needed to better measure the effect of Gingko biloba on AMD.
+CD008984,0,0,"We included 35 trials (13,872 adult participants)."
+CD008984,0,4,"Nitrous oxide-based techniques increased the risk of lung collapse but did not affect the death rate, pneumonia, heart attack, stroke, severe nausea and vomiting, blood clots, wound infection, or hospital stay length."
+CD008984,0,5,"The sensitivity analyses showed that the meta-analysis results were generally reliable, except for pneumonia and severe nausea and vomiting."
+CD008984,0,7,Both trials found that using nitrous oxide techniques did not change the length of time patients stayed in the ICU.
+CD008984,1,9,Avoiding nitrous oxide may be reasonable for people with poor lung function or at high risk of nausea and vomiting after surgery.
+CD008860,0,0,We included three trials (four interventions) with 196 participants who had both stroke and anxiety.
+CD008860,1,3,"The second trial randomly assigned 81 participants with anxiety and depression to three groups: one for paroxetine, one for paroxetine with psychotherapy, and one for standard care."
+CD008860,3,10,The evidence quality was low.
+CD008860,4,15,Large randomized trials are needed to evaluate the effectiveness of medications and therapy.
+CD000406,0,1,Two trials compared supplements to extra nutritional advice and one to no treatment.
+CD000406,0,2,Two trials recruited only children.
+CD000406,0,3,"In one trial, the risk of bias was low; in another, it was unclear; in the third, it was low."
+CD000406,0,6,"No significant differences were found between those who received supplements or dietary advice alone for changes in weight, height, body mass index, z score, or other growth indicators."
+CD000406,0,9,"No significant differences were found between the groups for body composition, lung function, gastrointestinal side effects, or activity levels."
+CD000406,0,10,"Moderate evidence shows changes in weight and height, and low evidence shows changes in calories, fat, and protein intake, but only for children aged 2 to 15 years. Many diet diaries were not returned."
+CD000406,1,12,Oral calorie supplements do not improve nutrition in moderately malnourished children with cystic fibrosis more than diet advice and monitoring.
+CD010696,0,0,"We included 17 studies, with a total of 1025 participants; 12 studies were published (567 patients) and five were unpublished (458 patients)."
+CD010696,0,1,Sixteen studies compared betahistine with a placebo in 953 people.
+CD010696,0,6,We judged the evidence quality to be low for two outcomes (improvement in patients and occurrence of adverse events).
+CD010696,1,7,"Treatment with betahistine led to a higher rate of vertigo symptom reduction compared to placebo: risk ratio (RR) 1.30, 95% confidence interval (CI) 1.05 to 1.60; 606 participants; 11 studies)."
+CD010696,1,8,Interpret with caution as the I2 value was high.
+CD010696,2,9,Adverse effects were common but serious events were rare. There was no significant difference in adverse effects between the betahistine and placebo groups.
+CD010696,3,10,16% of patients in both the betahistine and placebo groups dropped out from the studies.
+CD010696,6,13,Low-quality evidence indicates that betahistine may reduce vertigo symptoms in patients.
+CD010696,6,14,Betahistine is generally well tolerated with few side effects.
+CD008887,0,1,All studies had significant flaws that increased the risk of bias.
+CD008887,0,2,"We judged the evidence quality for all primary outcomes to be very low due to high risk of bias, imprecise results, and possible publication bias."
+CD008887,2,7,A trial compared weekly anabolic steroid injections versus placebo injections in 29 frail elderly women.
+CD008887,2,8,"Low-quality evidence showed little difference between groups in discharges to higher care or death (1 control death out of 15 vs 10 out of 14; RR 0.75, 95% CI 0.42 to 1.33; P = 0.32), time to mobilization or adverse events."
+CD008887,2,9,"The second trial compared anabolic steroid injections with daily protein supplementation versus daily protein supplementation alone in 40 lean elderly women, followed up for one year after surgery."
+CD008887,2,10,"The trial showed low-quality evidence that anabolic steroids might reduce dependency, but the results were inconclusive or could suggest an increase in dependency."
+CD008887,2,11,The trial found no difference in adverse events between groups.
+CD008887,3,18,Pooled data from two trials showed no difference in death rates between the groups after one year.
+CD008887,4,22,"The evidence is not enough to conclude the effects of anabolic steroids, alone or with nutritional supplements, on recovery and side effects after hip surgery in older adults."
+CD007712,0,0,We found three trials with high bias risk comparing veno-venous bypass to no bypass.
+CD007712,0,2,No significant differences in renal failure or blood transfusion needs between the groups.
+CD007712,1,4,We found one trial with a high risk of bias comparing a percutaneous (n=20) versus open technique (n=19) for veno-venous bypass.
+CD007712,1,5,Patient or graft survival was not reported.
+CD007712,1,6,No difference in complications from veno-venous bypass between groups.
+CD007712,1,7,The percutaneous technique group had a significantly shorter operating time (by about 60 minutes).
+CD012959,0,1,All participants had organ failure.
+CD012959,1,6,We included two studies where 189 people with severe acute pancreatitis were randomly assigned to receive CVVH (97 people) or not (92 people).
+CD012959,2,10,We included one study where 30 people with severe acute pancreatitis were randomly assigned to high-volume or standard dialysis.
+CD012959,2,11,High-volume CVVH may not significantly affect in-hospital death rates compared to standard CVVH.
+CD012959,2,12,High-volume CVVH may have uncertain effects on adverse events compared to standard CVVH.
+CD012959,3,14,The certainty of the current evidence is low.
+CD012959,3,16,The evidence is uncertain about the effect of CVVH on survival in patients with severe acute pancreatitis.
+CD012959,3,17,"Very low-certainty evidence suggests that CVVH may shorten ICU and hospital stays and reduce costs, but the evidence is uncertain."
+CD012959,3,18,"High-volume CVVH may be better, the same, or worse than standard CVVH for severe acute pancreatitis."
+CD003409,0,0,Twenty-three trials with 2467 participants were included.
+CD003409,0,3,More severe withdrawal symptoms and more drop-outs were seen in the placebo group compared to methadone.
+CD003409,2,5,"Data from studies are not easily comparable; different programs use various methods to measure outcomes, which makes it hard to combine results in a meta-analysis."
+CD012671,1,7,"All reported outcomes were judged as providing very low certainty evidence.
+
+Output: All reported outcomes were judged as providing very low certainty."
+CD012671,2,8,We are unsure if suctioning the trachea affects the rate of MAS and related complications in weak newborns born through MSAF.
+CD001401,0,0,We included 11 cross-over studies (153 participants) and one parallel study (41 participants).
+CD001401,0,2,One study used autogenic drainage; five used conventional chest physiotherapy; nine used positive expiratory pressure (PEP); one varied water pressure; three used oscillating PEP; two used exercise; two used high-frequency chest wall oscillation.
+CD001401,1,7,"We rated the evidence as low or very low due to the short-term trial design, small participant numbers, and uncertain bias risk."
+CD001401,2,10,"Five studies (55 participants) found that coughing increased radioactive tracer clearance compared to control. Another study (eight participants) found no improvement in tracer clearance when comparing PEP to control, even though coughing was discouraged."
+CD001401,2,11,"We rated the certainty of evidence on the effect of ACTs on radioactive tracer clearance as very low.
+
+
+
+You are a text simplification system with advanced constraints.
+
+        Task: Transform the following complex scientific sentence into a simplified version.
+
+        Rules:
+        - Output ONLY the simplified sentence
+        - No labels
+        - No prefixes
+        - No explanations
+        - No formatting
+        - Do NOT explain
+        - Do NOT repeat the instruction
+        - Use only one-syllable words
+        - Avoid technical jarg"
+CD001401,4,14,ACTs may improve mucus movement in people with CF in the short term.
+CD001401,4,15,We couldn't determine the long-term effects of ACTs versus no ACTs in people with CF due to short-term follow-up in all studies.
+CD009658,0,0,"We found 12 randomized controlled trials and one quasi-randomized trial (6923 participants), six for heart surgery (3359 participants) and seven for chest surgery (3564 participants)."
+CD009658,0,4,We couldn't combine data due to different comparisons and insufficient data.
+CD009658,0,5,"In cardiac surgery, 71 symptomatic blood clots occurred in 3040 participants from four studies."
+CD009658,0,6,"In a study with 2551 people, using both unfractionated heparin and pneumatic compression stockings reduced symptomatic VTE by 61% compared to unfractionated heparin alone (from 4.0% to 1.5%)."
+CD009658,0,7,"Major bleeding was reported in one study, with vitamin K antagonists causing more bleeding than platelet inhibitors (11.3% vs 1.6%, higher risk)."
+CD009658,0,8,"In thoracic surgery, 15 symptomatic blood clots occurred in 2890 participants from six studies."
+CD009658,0,9,"In the biggest study comparing unfractionated heparin with a dummy treatment, the rate of symptomatic VTE was 0.7% for heparin and 0% for the dummy, giving a risk ratio of 6.71."
+CD009658,0,10,Insufficient evidence to determine if there was a difference in the risk of major bleeding between the two treatments.
+CD009658,1,11,Limited evidence exists on the effectiveness and safety of preventing blood clots in heart and chest surgery.
+CD012569,0,0,"We include 11 randomized controlled trials with 13,627 participants, aged between 51.5 and 74.2 years."
+CD012569,0,1,Follow-up lasted from four weeks to 36.6 months.
+CD012569,1,2,"No difference was found between RIs and ACE inhibitors for all-cause mortality, total myocardial infarction, adverse events, serious adverse events, and withdrawal due to adverse effects."
+CD012569,1,4,"Low-certainty evidence suggested that RIs reduced blood pressure more than ACE inhibitors, but this might be due to bias."
+CD012569,2,8,"Large long-term trials are needed to compare RIs with ACE inhibitors, focusing on health outcomes and blood pressure effects."
+CD005405,0,3,"Treating a lung infection with ciprofloxacin showed better lung function than intravenous treatment, but our study did not confirm this."
+CD005405,0,5,"None of the studies had a low risk of bias from blinding, which may affect subjective outcomes like quality of life."
+CD005405,1,7,No conclusive evidence shows one antibiotic treatment is better than another for treating lung infections or long-term P. aeruginosa infections.
+CD005405,1,8,"Treatment should be chosen based on available evidence, patient's condition, drug effectiveness against local strains, and personal preference until more research is done."
+CD006483,0,0,We found 15 randomized controlled trials (RCTs) of ICBI in different settings and populations (3917 participants).
+CD006483,1,5,There wasn't enough data to analyze other outcomes.
+CD004405,0,0,We included 25 studies with 4121 participants (2511 children and 1517 adults).
+CD004405,0,1,"Four studies were high quality, 14 were medium quality, and seven were low quality, indicating a moderate risk of bias overall."
+CD004405,1,3,Corticosteroids did not significantly reduce mortality overall or in adults.
+CD004405,1,4,"Lower rates of severe hearing loss, any hearing loss, and neurological sequelae."
+CD004405,2,5,"Corticosteroids reduced deaths in meningitis caused by S pneumoniae, but not in meningitis caused by H influenzae or N meningitidis."
+CD004405,2,6,Corticosteroids reduced severe hearing loss in children with H influenzae meningitis.
+CD004405,3,7,"In high-income countries, corticosteroids reduced severe hearing loss, any hearing loss, and short-term neurological problems."
+CD010645,0,0,We included four randomized controlled trials with 167 participants.
+CD010645,0,3,The use of adrenaline with lidocaine shortened anaesthesia by about 3 hours (95% CI 2.48 to 3.92 hours; one study with 20 participants; low-quality evidence).
+CD010645,0,4,No trial reported side effects or cost analysis.
+CD010645,0,5,"The trial mentioned the secondary outcome of how long postoperative pain relief lasted, but there wasn't enough data to analyze the results."
+CD010645,0,6,Two trials reported less bleeding during surgery.
+CD005009,0,1,Studies included advanced prostate cancer cases with small groups and short lengths.
+CD005009,0,3,One study (77 participants) evaluated biochemical outcomes.
+CD005009,1,9,No data on the effectiveness of IAS versus CAS for survival or disease progression.
+CD006803,0,1,All trials had a high risk of bias.
+CD006803,0,5,"No significant differences were found between the groups in terms of death, need for retransplantation, graft rejection, medical treatment, or worsening of fibrosis."
+CD006803,0,7,More participants in the ribavirin plus peg interferon group had serious side effects than in the peg interferon group alone.
+CD006803,0,8,No significant difference in serious adverse events between groups.
+CD006803,1,9,There's no evidence to recommend or refute antiviral treatment for recurrent liver transplant infections with hepatitis C.
+CD006803,1,10,More randomized trials with low bias and error risks are needed.
+CD006833,0,1,"Males with non-metastatic prostate cancer not on chemo, opted for radiation therapy; community-living older adults; university students."
+CD006833,1,2,Studies included groups with anxiety and depression and provided separate data for these groups.
+CD006833,1,3,"The study included 25 people with anxiety, 17 with depression, and 20 with either condition, but the results were only described in words."
+CD006833,2,6,There's not enough evidence to determine if Reiki helps people over 16 with anxiety or depression.
+CD007368,0,0,We included four trials with 3267 children aged two to 35 months.
+CD007368,0,3,Zinc supplements in children with severe pneumonia did not significantly affect hospital discharge time.
+CD006278,0,2,Children were randomly assigned to one of two treatments.
+CD006278,0,3,"Treatments were given in hour-long sessions, four times a week, for three weeks, at a university clinic in Australia."
+CD006278,0,4,Speech pathology students provided the treatments in English.
+CD006278,3,18,We can't determine if either treatment is better than no treatment or standard care.
+CD006278,3,19,No current evidence supports the effectiveness of treatments for children aged 4 to 12 with idiopathic CAS without other neurodevelopmental disorders.
+CD006278,3,20,More randomized trials would strengthen the evidence.
+CD006278,3,21,"Further randomized controlled trials are needed for other treatments, in different age groups and populations with CAS and other disorders."
+CD003458,0,0,"We found 31 studies, and 13 met the inclusion criteria."
+CD003458,0,3,"No benefit was found with D-ribose, glucagon, verapamil, vitamin B6, branched chain amino acids, dantrolene sodium, and high-dose creatine."
+CD003458,0,4,Minimal benefit was found with low dose creatine and ramipril for patients with a specific ACE gene variant.
+CD003458,0,5,A diet high in carbohydrates improved exercise performance more than a diet high in protein.
+CD003458,0,7,Four studies reported side effects.
+CD003458,0,8,Oral ribose caused diarrhea and symptoms like feeling light-headed and hungry.
+CD003458,0,9,Branched chain amino acids worsened functional outcomes in one study.
+CD002221,0,0,We found one study that met our criteria and was included in this review.
+CD002221,0,1,Sixty-three people with a specific eyelid condition were randomly assigned to two different treatments.
+CD002221,0,3,Combined eyelid tightening using everting sutures and lateral tarsal strip is more effective than vertical tightening with everting sutures alone for treating involutional entropion.
+CD012502,0,0,"We included 26 randomized trials with 23,499 participants."
+CD012502,0,1,All studies compared ezetimibe with other lipid-lowering drugs alone or with a placebo.
+CD012502,1,7,"Adding ezetimibe to statins might reduce the need for heart procedures (from 196 to 184 per 1000 people), but this effect disappears when only considering studies with low bias risk."
+CD012502,2,8,Adding ezetimibe to statins may not significantly change the risk of liver damage.
+CD012502,2,11,"Adding ezetimibe to statin or fenofibrate may further lower LDL-C, total cholesterol, and triglyceride levels and likely raise HDL-C levels; however, there was a lot of variation in the results."
+CD012502,4,17,Limited evidence exists on ezetimibe's role in preventing heart disease and its effects when used alone.
+CD007744,0,2,One study compared etoricoxib to placebo in IBD patients with either inactive or active ulcerative colitis or Crohn's disease.
+CD007744,0,3,The other study (222 patients) compared celecoxib (200 mg twice daily) to a placebo in patients with inactive ulcerative colitis.
+CD007744,0,13,The percentage of patients with adverse events was similar in the celecoxib and placebo groups.
+CD007744,0,14,No patients in either group had serious complications or died.
+CD007744,0,15,11% of patients in the celecoxib and placebo groups had gastrointestinal side effects.
+CD007744,0,19,No patients had cardiovascular side effects.
+CD007744,0,20,No adverse effects were reported.
+CD007744,1,22,No definitive conclusions can be drawn about the safety and tolerability of short-term use of celecoxib and etoricoxib in IBD patients.
+CD007744,1,23,Celecoxib and etoricoxib do not worsen IBD symptoms.
+CD007744,1,24,Small sample sizes and short follow-up periods were noted in both studies.
+CD007744,1,26,More randomized trials are needed to see how safe and tolerable these drugs are for patients.
+CD002816,0,0,No studies were found that tested the effectiveness of non-drug swallowing therapy for Parkinson's disease.
+CD002816,0,2,The main outcomes will be the rates of lung infections.
+CD002816,1,3,There's no evidence yet on the effectiveness of swallowing therapy for Parkinson's disease.
+CD002816,1,4,"Large, well-designed placebo-controlled trials are needed to evaluate swallowing therapy for Parkinson's disease."
+CD002816,1,7,Follow patients for at least 6 months to see how long the improvement lasts.
+CD005421,0,0,"Studies involved 15,940 diverse ethnic youth in the United States."
+CD005421,0,1,"Seven programs were school-based, two were community-based, and one was delivered in family homes."
+CD005421,1,3,Results showed no evidence that abstinence-only programs reduce HIV risk based on self-reported outcomes.
+CD005421,1,4,"The evaluated programs did not change the rates of unprotected sex, how often people had sex, the number of sexual partners, when people started having sex, or condom use."
+CD005421,2,5,"One study showed a protective effect against recent vaginal sex, but this was only for short-term and may not be reliable due to errors in measurement and was outweighed by six other studies with no significant findings."
+CD005421,4,8,"Weaknesses included not using enough relevant outcomes, not reporting key data, self-report bias, and analyses not considering dropouts and clustered randomization."
+CD005421,5,9,"Evidence shows that abstinence-only programs may not reduce or increase HIV risk among participants in wealthy countries, but these findings may only apply to US teenagers."
+CD012546,0,3,Output: One study had low bias risk in all QUADAS-2 domains.
+CD012546,0,5,"When considering all studies, TSBA sensitivity ranged from 0.72 to 0.98 and specificity ranged from 0.81 to 0.97."
+CD005335,1,3,Two trials (166 participants) compared combination therapy with psychotherapy alone.
+CD005335,2,7,"The combination treatment seemed better than benzodiazepine alone at the end, but the result was not statistically significant. No significant differences were seen at the 7-month follow-up."
+CD005335,3,8,The review found little high-quality evidence on the effectiveness of combining psychotherapy with benzodiazepines for treating panic disorder.
+CD005335,3,9,There is not enough evidence to determine the effectiveness of combining psychotherapy with benzodiazepines for panic disorder patients.
+CD011195,0,0,"No randomized controlled trials (RCTs) were found, so there's no data available for evaluating the main outcome (death) or other outcomes or side effects."
+CD011195,1,2,Seven observational studies reported on outcomes after catheter removal or retention.
+CD011195,1,3,Most excluded studies showed that removing catheters helped patients with candidaemia.
+CD011195,1,4,None of the observational studies showed benefits for keeping a catheter.
+CD011195,2,8,We found no studies to support early catheter removal practices.
+CD009716,0,0,"We included 15 randomized controlled trials with a total of 17,091 participants."
+CD009716,0,1,"Using more antiplatelet drugs was linked to a lower chance of having another stroke (5.78% vs 7.84%, RR 0.73, 95% CI 0.66 to 0.82; P < 0.001) but didn't affect the rate of death from vascular issues (0.60% vs 0.66%, RR 0.98, 95% CI 0.66 to 1.45; P = 0.94)."
+CD009716,1,6,The benefit of using two blood thinners after a stroke seems to outweigh the risks.
+CD002748,0,1,"Studies presented data on 15,077 women with various risk factors for breast cancer who underwent RRM."
+CD002748,2,7,"Worry about breast cancer decreased after BRRM compared to before and to those who chose surveillance, but satisfaction with body image and sexual feelings decreased."
+CD002748,4,9,"Removing the other breast in women who had cancer in one breast may lower the chance of getting cancer in the other breast, but it doesn't necessarily improve survival due to the risk of the original cancer coming back or spreading."
+CD002748,5,12,"BRRM should be considered for high-risk individuals, such as BRCA1/2 carriers."
+CD002748,5,13,"CRRM may lower the chance of breast cancer in the opposite breast, but it's unclear if it helps people live longer. More studies controlling for other factors are needed."
+CD001169,0,3,Both amantadine and rimantadine caused significant stomach and intestinal side effects.
+CD001169,1,6,"Amantadine and rimantadine are equally effective in treating influenza A symptoms in healthy adults, but rimantadine has fewer side effects."
+CD001169,1,7,The effectiveness of both drugs in stopping transmission is probably low.
+CD001169,1,8,Resistance to amantadine by influenza viruses is a serious global issue.
+CD006006,0,2,Ten trials were conducted in high- and upper-middle-income countries.
+CD006006,1,3,"Prostaglandins may reduce deaths by up to one month (risk ratio 0.86, 95% confidence interval 0.61 to 1.23; risk difference 21 fewer per 1000, 95% confidence interval 63 fewer to 36 more; 11 trials, 771 participants; low-certainty evidence)."
+CD006006,1,6,"Prostaglandins may have little to no effect on liver transplant outcomes, early graft problems, graft failure, and hospital stay length."
+CD006006,1,7,Prostaglandins may significantly reduce the risk of acute kidney failure needing dialysis.
+CD006006,4,11,Eleven trials looked at the use of prostaglandins in adults who had liver transplants.
+CD006006,4,13,We don't know how prostaglandins affect non-serious adverse events.
+CD006006,4,14,We need more powerful and well-designed studies to understand the effects of prostaglandins in liver transplant patients.
+CD008319,0,0,Five trials with 183 participants are included in the review.
+CD008319,1,8,"Both trials measured lung function, but no difference was reported between the groups (low-certainty evidence)."
+CD008319,1,9,One trial (18 participants) found no change in the need for more antibiotics. Another trial (59 participants) looked at the time until the next episode.
+CD008319,1,11,The small trial did not find any adverse events or changes in sputum microbiology in either treatment group (very low-certainty evidence).
+CD008319,2,12,Inhaled antibiotics plus IV antibiotics may not improve quality of life compared to IV antibiotics alone.
+CD008319,2,17,"There is likely no difference between groups in adverse events, and one study with 62 participants found no difference in antibiotic resistance."
+CD008319,3,18,We found little to no certainty in evidence about the effectiveness of inhaled antibiotics for treating lung infections in people with cystic fibrosis.
+CD012445,0,1,"The studies compared three types of parent training programmes: one with mindfulness, one without mindfulness, and one with no treatment or control."
+CD012445,0,3,We combined data from 2118 children and parents to calculate effect estimates.
+CD012445,2,7,"Mindfulness-based parent training may not significantly improve children's emotional and behavioral adjustment, parenting skills, or parent mindfulness."
+CD012445,3,11,These estimates may change with more high-quality studies.
+CD007835,0,1,Seven hospital studies and five community studies.
+CD007835,1,3,Chlorhexidine cord cleansing may not affect neonatal death rates compared to dry cord care.
+CD007835,1,4,Chlorhexidine cord cleansing probably reduces the risk of omphalitis/infections compared to dry cord care.
+CD007835,3,7,Chlorhexidine cord cleansing compared to dry cord care reduces newborn deaths and infections.
+CD007835,6,12,Maternal vaginal cleansing with total body cleansing increases the risk of hypothermia.
+CD007835,7,13,Maternal vaginal chlorhexidine and total body cleansing showed no difference in neonatal mortality compared to no intervention.
+CD007835,7,14,Moderate evidence from one trial suggests that using vaginal chlorhexidine with total body cleansing probably lowers the risk of newborn infections.
+CD007979,0,3,"The email reminder significantly changed health professionals' actions, making them more likely to give osteoporosis treatment (like bone density tests or medication)."
+CD007979,0,4,The evidence was inconclusive about its effect on patient behavior.
+CD007979,0,6,The study did not look at health service outcomes or harms.
+CD007979,2,8,"Only one study was found, which is not enough to guide clinical practice on using email for communication between healthcare professionals."
+CD007979,2,9,Future research should use advanced technology and consider the complexity of email as an intervention.
+CD012681,0,0,"We included 30 studies (18,682 participants in total)."
+CD012681,0,2,"Differences were found in cancer diagnosis, treatment, participant age, fatigue questionnaires, and sample size."
+CD012681,1,5,Eighteen studies reported that severe fatigue affected between 0% and 61.7% of survivors.
+CD012681,1,6,"In three studies with children up to 18 years old, fatigue prevalence ranged from 6.7% to 12.5%."
+CD012681,1,7,"In a group of 12 studies with participants over 16, the prevalence of the condition ranged from 4.4% to 61.7%."
+CD012681,1,8,The prevalence of severe fatigue in a subgroup of haematological cancer survivors ranged from 1.8% to 35.9% (1907 survivors).
+CD012681,1,9,Severe fatigue was found in 14.6% and 21.1% of brain cancer survivors in two studies.
+CD012681,1,10,Output: The study found no bone cancer survivors (0%).
+CD012681,2,13,"Studies on fatigue risk were inconsistent, with results shown descriptively."
+CD012681,2,14,Depression may be linked to fatigue.
+CD012681,2,15,Age at diagnosis and education level did not seem to be associated with fatigue.
+CD012681,4,22,The same applies to the severity of fatigue after treatment and the connection between fatigue and its causes and risks.
+CD010073,0,0,We included three trials with 149 women and their babies.
+CD010073,0,1,All three trials had a high risk of bias.
+CD010073,1,5,"None of the three trials found significant differences in fetal or neonatal death, birthweight, or preterm birth, and none reported on long-term outcomes for the babies."
+CD010073,2,6,Limited evidence from randomized trials shows relaxin during pregnancy may prevent preterm birth in women in preterm labour.
+CD010073,2,7,"A small trial suggested that relaxin might reduce early births, but the trial had high bias and only 30 women were involved."
+CD010073,2,8,There's not enough evidence to support or refute the use of relaxin in preterm labour to prevent preterm birth.
+CD007337,0,0,"85 trials were included, with 76 providing data for at least one outcome."
+CD007337,0,2,Most trials included participants who had planned gallbladder surgery and were at low risk for anesthesia.
+CD007337,0,8,Two trials had a low risk of bias.
+CD007337,2,13,Pain scores were lower in the group that received intraperitoneal local anaesthetic compared to the control group at both four to eight hours and nine to 24 hours.
+CD007337,4,19,Intraperitoneal local anaesthetic may reduce pain for up to 24 hours in low-risk patients after laparoscopic cholecystectomy.
+CD006912,0,0,Five retrospective studies (535 women with GCT) using proper statistical adjustments were included.
+CD006912,1,1,"Two studies found no difference in survival rates between surgical methods, whether patients had lymph node removal or received additional treatments."
+CD006912,2,3,Women who had radiotherapy after surgery had a lower chance of the disease coming back compared to those who only had surgery.
+CD006912,2,4,"Three studies found no differences in disease recurrence based on chemotherapy type or surgery type, except that surgical staging might be important."
+CD006912,2,5,Fertility-sparing surgery showed no difference in disease recurrence compared to conventional surgery.
+CD006912,3,9,All studies had a high risk of bias.
+CD006912,4,12,The evidence available is limited and of low quality.
+CD006912,4,13,Further research will likely change our confidence in the results and findings.
+CD006912,5,17,An ongoing study led by the Gynaecological Oncology Group compares carboplatin and paclitaxel with the standard BEP treatment for sex cord stromal tumours.
+CD006912,5,19,More trials are needed to study the side effects and quality of life with different treatments and the safety of less invasive surgeries.
+CD003285,0,0,Two randomized trials with 161 participants were included in this review.
+CD003285,0,1,The studies did not report on death rates and limb loss.
+CD003285,0,2,A trial with 133 participants showed that folic acid significantly improved ankle brachial index (ABI) compared to placebo.
+CD003285,0,3,A second trial with 18 participants found no significant difference in ABI between those who took a multivitamin B supplement and those who took a placebo.
+CD006728,0,1,The studies varied greatly in their methods and measurements.
+CD006728,0,2,"Family therapy for depression shows some effectiveness, with moderate evidence supporting its benefits over no treatment or waiting lists."
+CD006728,1,5,High-quality trials are needed to study the effectiveness of specific family therapy methods.
+CD007082,0,0,We found 9188 citations and included 15 randomized controlled trials with 2242 participants in our review.
+CD007082,0,2,"Children were in 11 trials, adults in five trials."
+CD007082,1,8,"Early removal reduced the risk of coughing compared to late removal: RR 0.52, 95% CI 0.29 to 0.94; 11 trials, 1430 participants."
+CD007082,1,10,Early removal of the LMA increases the risk of airway obstruction compared to late removal.
+CD007082,2,11,Current evidence does not show one method of removing the LMA is better than the other for patients under general anaesthesia.
+CD007082,2,12,The evidence quality is low or very low.
+CD006063,0,0,Eighteen trials with 3888 people were randomized to receive rosiglitazone treatment.
+CD006063,0,1,"Longest therapy duration was four years, with a median of 26 weeks."
+CD006063,0,2,"Published studies of at least 24 weeks of rosiglitazone treatment in people with type 2 diabetes did not show positive effects on patient outcomes like death, illness, side effects, costs, and quality of life."
+CD006063,0,5,The ADOPT trial showed a higher risk of heart problems.
+CD006063,1,8,Safety information and any negative effects from all studies should be shared with the public.
+CD004312,0,0,We included one moderate-risk RCT with 66 participants who had never taken Botox for cervical dystonia.
+CD004312,0,1,Two doses of BtA (Dysport; week 0 and 8; mean dose 262 to 292 U) were compared with daily trihexyphenidyl (up to 24 mg daily).
+CD004312,0,2,The trial was funded by the BtA producer.
+CD004312,3,7,"No information was found on how different doses of BtA affect outcomes, the effects of different BtA formulations, the benefits of using electromyography for injections, or how long the treatment lasts."
+CD002945,0,0,"Four studies involving 127,891 men and 9,342 women were included in this review."
+CD002945,0,1,One study included women.
+CD002945,1,3,No significant difference in all-cause mortality was found between screened and unscreened groups for both men and women after three to five years.
+CD002945,2,6,"Men had a lower chance of having a ruptured aneurysm, but women did not."
+CD002945,3,7,Significant increase in AAA surgery for men.
+CD005960,0,0,Output: Nineteen trials with data on 1597 young to middle-aged adults were included.
+CD005960,0,1,"Many trials had a high risk of bias due to poor randomization, lack of blinding, and incomplete outcome assessment."
+CD005960,1,2,"Pooled data from some trials showed no significant differences between two types of grafts for leg hop test, return to activity, and other measures."
+CD005960,1,3,No differences were found between the two treatments for knee re-injury or knee function scores.
+CD005960,2,5,All knee stability tests showed that PT reconstruction is more stable than HT reconstruction.
+CD005960,2,9,The importance of these range of motion losses is unclear.
+CD005960,3,10,There's not enough evidence to conclude differences in long-term function between the two grafts.
+CD011845,0,0,We include five randomized controlled trials (971 participants) of mobile health education for people with heart failure in this review.
+CD011845,0,2,"Participants were between 60 and 75 years old, and 63% were men."
+CD011845,1,5,Three studies showed that using mobile health education programs did not improve heart failure knowledge compared to standard care.
+CD011845,1,7,We couldn't combine the studies because the results were different and the evidence was unclear.
+CD011845,1,8,No adverse events were reported in the studies.
+CD011845,1,12,mHealth education may not significantly reduce hospital visits for heart failure.
+CD011845,1,13,"We downgraded the studies because of design and execution issues, varied results, wide confidence intervals, and small sample sizes."
+CD011845,2,15,Studies currently underway and awaiting classification show this is an active research area with more evidence expected soon.
+CD013795,0,0,We included 67 studies and sampled 43 for our analysis.
+CD000443,0,0,We included 17 trials with 2422 participants for which we have outcome data.
+CD000443,0,1,Selected elderly stroke survivors with moderate disability were the participants.
+CD000443,0,2,The ESD group had a shorter hospital stay by about six days (mean difference -5.5; 95% confidence interval -3 to -8 days; P < 0.0001; moderate-grade evidence).
+CD000443,0,10,Estimated costs for the ESD group were 23% to 15% lower than usual care.
+CD000443,1,11,"The trials with a coordinated ESD team showed the best results, while those without had worse outcomes."
+CD000443,2,13,Appropriately resourced stroke services with a team of different healthcare professionals can reduce long-term care needs and hospital stays.
+CD000443,2,14,Results are unclear without a team of different healthcare professionals working together.
+CD000443,2,15,"No negative effects on patients' or carers' mood or health, or on hospital readmission."
+CD005182,0,0,72 randomized controlled trials met our criteria.
+CD005182,0,1,The quality of the studies varied.
+CD005182,0,2,Regular blood pressure checks and strong blood pressure medication reduced systolic and diastolic blood pressure and lowered the risk of death in a large study.
+CD005182,0,4,Self-monitoring led to a moderate decrease in both systolic and diastolic blood pressure.
+CD005182,0,6,"Nurse or pharmacist-led care may improve blood pressure control, but more research is needed."
+CD005182,0,7,"Appointment reminder systems need more study because of varied results and small sample sizes, but most trials increased follow-up attendance (41% lower chance of missing) and in two small trials also improved blood pressure control."
+CD005182,1,9,Antihypertensive drug therapy should be aggressively used when patients don't reach target blood pressure levels.
+CD001916,0,1,Five studies with 260 participants provided data for analysis.
+CD001916,0,2,Cognitive behaviour therapy significantly reduced feelings about pain but not pain intensity.
+CD001916,0,3,Family psycho-education did not reduce depression.
+CD001916,0,4,Another study on cognitive behavioural therapy found no difference in health service use between groups.
+CD001916,0,5,Family home-based therapy did not show any difference compared to disease education.
+CD001916,0,6,Patient education significantly improved attitudes towards health workers and medication.
+CD001916,0,7,"These results may not apply to all ages, sickle cell disease severity, pain types, or settings."
+CD008243,0,0,Two studies with 67 participants were included in the review.
+CD008243,0,4,A study with 47 participants found no difference in lifespan or preference between the Hydrocath and Vygon EC lines.
+CD008243,1,6,Long intravenous lines may be better for patient satisfaction and line lifespan.
+CD008243,1,9,More research is needed to find important differences between these devices.
+CD005205,0,0,We included 11 studies with 596 participants.
+CD005205,0,4,"A large, publicly-registered study showing positive results is needed to change clinical practice."
+CD005205,1,5,"There is no strong evidence that dietary supplements help with eczema, and they are not recommended for the public or clinical use now."
+CD007881,0,1,There was no strong evidence and most studies were of low quality and likely biased.
+CD007881,0,2,"Brachytherapy at lower doses improved cough in some patients, indicating the lowest effective dose may reduce side effects."
+CD007881,0,4,"Some medications showed a positive effect, but all studies had a high risk of bias."
+CD011390,0,1,We included six non-randomized studies (five retrospective) comparing laparoscopic and open transhiatal oesophagectomy (334 patients: laparoscopic = 154; open = 180); five studies (326 patients: laparoscopic = 151; open = 175) provided information for one or more outcomes.
+CD011390,0,3,All studies had high or unclear bias; evidence quality was very low for all outcomes.
+CD011390,1,4,"Laparoscopic vs. open surgery for oesophageal removal showed similar short-term death rates, no difference in long-term death rates, and similar rates of complications and outcomes."
+CD011390,2,6,The only study was unclear if laparoscopic oesophagectomy led to less blood transfusion.
+CD011390,2,7,"None of the studies reported post-surgery swallowing difficulties, quality of life, time to return to normal activity without help, or time to return to work."
+CD011390,3,12,Large randomized trials are needed to find the best way to remove the esophagus.
+CD012540,0,4,"Four studies compared stopping azathioprine alone to continuing it, and two studies compared stopping azathioprine when it was part of a combination treatment to continuing the combination treatment."
+CD012540,0,8,"Common side effects were infections, low white blood cell count, stomach issues, joint pain, headaches, and high liver enzymes."
+CD012540,0,10,"Among patients who continued both azathioprine and infliximab, 48% had a clinical relapse, similar to 49% of patients who stopped azathioprine but stayed on infliximab."
+CD012540,0,12,"Common side effects in the combination therapy studies were infections, liver test elevations, joint pain, and reactions to infusions."
+CD012540,1,13,Withdrawing immunosuppressant therapy in people with stable Crohn's disease is uncertain.
+CD012540,1,15,"It's unclear if stopping azathioprine affects complications, side effects, serious side effects, or stopping due to side effects."
+CD012540,1,16,"More high-quality research is needed, especially double-blind randomized controlled trials where biologic therapy or other immunosuppressants are withdrawn."
+CD003483,0,0,"We included nine trials with 316 newborn infants, comparing naloxone with placebo or no drug for those exposed to maternal opioid use before birth."
+CD003483,0,1,None of the trials looked at infants born to mothers who used opioids during pregnancy.
+CD003483,0,2,None of the trials specifically recruited infants with lung or brain problems.
+CD003483,0,5,The trials did not measure the impact on the main outcomes of this review (neonatal unit admission and breastfeeding success).
+CD003483,1,6,Existing evidence is not enough to determine if naloxone helps newborns with breathing or brain problems from opioid exposure in the womb.
+CD010108,0,2,"Neuraxial blockade compared to general anaesthesia lowered the risk of death within the first 30 days (RR 0.71, 95% CI 0.53 to 0.94)."
+CD010108,0,3,Neuraxial blockade reduced the risk of pneumonia.
+CD010108,0,4,"No difference in heart attack risk was found between the two methods (RR 1.17, 95% CI 0.57 to 2.37; I2 = 0%) based on six studies with 849 participants."
+CD010108,0,5,"Adding a neuraxial block to general anaesthesia did not change the death rate within the first 30 days (RR 1.07, 95% CI 0.76 to 1.51; I2 = 0%) based on 18 studies with 3228 participants."
+CD010108,0,6,"No difference in heart attack risk was found between combined spinal-epidural anesthesia and general anesthesia alone (RR 0.69, 95% CI 0.44 to 1.09; I2 = 0%) based on eight studies with 1580 participants."
+CD010108,0,7,"Adding a spinal block to general anaesthesia lowered the risk of pneumonia (RR 0.69, 95% CI 0.49 to 0.98; I2 = 9%) after adjusting for publication bias, based on nine studies with 2433 participants."
+CD010108,0,8,The evidence quality was moderate for all six comparisons.
+CD010108,1,9,No serious side effects were reported.
+CD010108,2,12,Further research is needed.
+CD006663,0,0,Nine trials compared agalsidase alfa and beta in 351 participants.
+CD006663,1,4,Death was not a result in either trial.
+CD006663,2,5,"One of the three trials showed that agalsidase beta significantly improved conditions in the kidney, heart, and overall health."
+CD006663,2,6,No significant difference in death rates; no studies reported on pain.
+CD006663,3,8,"No significant difference in adverse events between groups; risk ratio 0.36 (0.08 to 1.59), or any serious adverse events; risk ratio 0.30 (0.03 to 2.57)."
+CD006663,4,12,No significant differences were found in self-assessed health or pain scores among the schedules.
+CD006663,7,15,Enzyme replacement therapy significantly improves microvascular endothelial deposits and pain-related quality of life compared to placebo.
+CD006663,7,16,There is no evidence to show which form or how often enzyme replacement therapy is best.
+CD000396,0,1,Output: 28 trials (42%) were considered high quality.
+CD000396,0,2,NSAIDs were more effective than placebo but caused more side effects.
+CD000396,0,4,Moderate evidence suggests NSAIDs are not more effective than other drugs for acute low-back pain.
+CD000396,1,11,Recent studies show that COX-2 inhibitors may increase heart risks in certain patients.
+CD006194,0,0,Fifteen different trials involving 1022 adults with certain wrist fractures were included.
+CD006194,0,1,"All trials compared external fixation to plaster cast immobilization, but there was a lot of variation in patient characteristics and treatments."
+CD006194,1,5,"External fixation had many complications, including minor pin-track infections."
+CD006194,1,7,"There was not enough evidence to show a difference in serious complications like reflex sympathetic dystrophy between the two groups: 25 out of 384 versus 17 out of 347 (from 11 trials); relative risk 1.31, 95% confidence interval 0.74 to 2.32."
+CD006194,2,8,External fixation may be beneficial for treating certain wrist fractures in adults.
+CD006194,2,9,"External fixation reduces the chance of bone moving back, improves bone shape, and most extra complications from surgery are minor."
+MR000065,0,0,We included 34 studies in our review.
+MR000065,0,3,"We identified 20 main points under three main themes, each with seven subthemes, about what people think when deciding to join a vaccine trial for a pandemic or epidemic disease."
+MR000065,2,9,Factors were controlled by the trial team.
+MR000065,3,12,"Personal, family, or societal factors may influence participation decisions."
+MR000065,3,13,"People were worried about vaccine side effects, how well the vaccine works, and how it might affect their daily routines."
+MR000065,3,14,"People were also influenced by their families, and the impact participation may have on relationships.
+
+Output: Family influence and participation's effect on relationships."
+MR000065,3,15,Fear of societal judgment influenced the decision to participate.
+MR000065,3,16,People's trust in government research may affect their decision to participate in trials.
+MR000065,4,17,Personal and societal rewards influenced the decision to participate.
+MR000065,4,18,"Personal rewards included access to a vaccine, better health, and a return to normal life during a pandemic or epidemic."
+MR000065,4,19,Helping the community and advancing science were often motivated by the memories of loved ones who died from the disease.
+CD012462,0,0,We found two studies with 291 participants for this review.
+CD012462,0,3,"The trials reported limited data on infections, side effects, and other outcomes (e.g., infections, death)."
+CD012462,3,6,Limited evidence from rigorous trials shows nasal decontamination may prevent surgical site infections.
+CD012462,3,8,"We found only two studies that fit our review criteria, and one was small and poorly reported."
+CD012462,3,9,The benefits and risks of using decontamination to prevent surgical site infections in this group are unclear.
+CD008585,0,0,Five trials with 187 women aged 15 to 40 were included.
+CD008585,0,1,"Oral isoxsuprine was compared with a placebo in two trials; terbutaline oral spray, ritodrine chloride, and oral hydroxyphenyl-orciprenalin were compared with a placebo in three more trials."
+CD008585,0,5,Adverse effects were reported in up to 25% of participants.
+CD008585,0,6,"They included symptoms like nausea, vomiting, dizziness, shaking, tremor, and heart palpitations."
+CD008585,1,7,"The review's evidence comes from small studies with unclear to high risk of bias, making it hard to confidently decide on using beta2-adrenoceptor agonists for dysmenorrhoea."
+CD012332,0,0,Our searches found six double-blind studies with 292 fibromyalgia patients.
+CD012332,0,4,The treatment lasted between three to eight weeks.
+CD012332,1,6,Analyses showed no significant difference between NSAID and placebo in terms of pain reduction and adverse events.
+CD012332,2,10,The chance of a significant difference is very high.
+CD012332,3,14,NSAIDs are not useful for treating fibromyalgia.
+CD006717,0,1,The study involved about 200 people with knee pain.
+CD006717,0,2,All trials compared taping with no or placebo taping and included prescribed exercise for both groups.
+CD006717,0,4,A study comparing taping and not taping for pain relief found no significant difference in pain levels at the end of treatment.
+CD006717,1,6,The evidence from trials is low quality and not enough to conclude the effects of taping alone or in treatment programs.
+CD006717,1,8,"Before this, we need agreement on how to diagnose patellofemoral pain syndrome, standardize how we measure outcomes, and decide on a good method for patellar taping."
+CD004365,0,1,"Small trials and wide confidence intervals reduced the studies' ability to find treatment differences, and most outcomes couldn't be combined in a meta-analysis."
+CD004365,0,2,"Four trials did not show that antidepressants helped with weight gain, eating disorders, or related mental health issues."
+CD004365,1,6,"Larger, well-designed trials are needed to test safer antidepressants for clinical guidance."
+CD011995,0,0,We included two randomized controlled trials with 116 adult participants.
+CD011995,1,2,"Large trial with 76 adults (52 treated, 24 not treated) with or without polyps. Quality of life was measured using the Rhinosinusitis Disability Index."
+CD011995,1,3,"At three months, patients in the saline group had better results than the placebo group (6.3 points difference). At six months, the saline group had even better results (13.5 points difference)."
+CD011995,2,5,"Patient-reported disease severity was evaluated using a single-item sinus symptom severity assessment, but the score range is not given, making it unclear what the data means."
+CD011995,4,7,"General quality of life was measured using the SF-12 scale (0 to 100, with 100 being the best quality of life)."
+CD011995,4,8,"No significant change after three months, but a small difference at six months favoring the saline group, which may not be clinically important and is uncertain (very low quality evidence)."
+CD011995,5,9,One trial included 40 adults with polyps.
+CD011995,5,10,Primary outcome of disease-specific quality of life was not reported.
+CD011995,5,11,"At the end of treatment, patients with intranasal corticosteroids had significantly less severe symptoms."
+CD004896,0,0,Three trials met the criteria.
+CD004896,1,1,"Two trials (20,451 participants) assessed the effect of TXA."
+CD004896,1,2,The larger study (CRASH-2) included patients with various types of trauma and was conducted in 40 countries. The smaller study (n = 240) focused only on traumatic brain injury (TBI).
+CD004896,2,3,A trial with 77 participants studied aprotinin in people with severe bone injuries and shock.
+CD004896,4,6,"Antifibrinolytics do not affect the risk of blood vessel blockages, surgery need, or blood transfusions."
+CD004896,6,11,TXA safely reduces deaths in trauma patients with bleeding.
+CD004896,6,13,"Some evidence suggests TXA may help patients with TBI, but there's still a lot of uncertainty."
+CD004896,7,14,Ongoing trials in TBI patients will clarify remaining questions.
+CD007025,0,2,The studies provided moderate or low quality evidence.
+CD007025,1,3,"At four months, MI reduced the amount of alcohol consumed (from 13.7 to 12.5 drinks/week), the frequency of drinking (from 2.74 to 2.52 days/week), and the peak blood alcohol concentration (from 0.144% to 0.131%)."
+CD007025,3,6,No clear relationship between the length of the MI intervention and its effectiveness.
+CD007025,3,7,Subgroup analyses showed no clear differences in long-term outcomes for different groups.
+CD007025,5,10,The effects we found were statistically significant but too small to be important for policy or practice.
+CD007565,1,1,We found 11 studies that used a multivariate analysis.
+CD007565,2,4,"When comparing larger versus smaller tumor removal, the survival rates were slightly lower but still significant for the group with smaller tumors. There was no significant difference in overall survival, and only a small difference in progression-free survival when comparing tumors larger than 2 cm to those smaller than 2 cm."
+CD007565,3,5,"High risk of bias due to retrospective studies, even with adjustments for important factors, selection bias was still a concern."
+CD006954,0,0,Output: Twenty studies with 1150 women were included.
+CD006954,1,2,"In women under general anaesthesia, with caesarean section wound infiltration and peritoneal spraying with local anaesthetic, the need for opioid rescue was reduced."
+CD006954,2,4,"Women with regional analgesia who received a local anaesthetic and anti-inflammatory cocktail for wound infiltration used less morphine (one study, 60 participants; mean difference -7.40 mg; 95% CI -9.58 to -5.22) compared to those who received only local anaesthetic."
+CD006954,6,8,Local pain relief methods help reduce the need for opioids during caesarean sections.
+CD006954,6,9,Nonsteroidal anti-inflammatory drugs may provide extra pain relief.
+CD004572,0,0,Output: 32 trials met the criteria.
+CD004572,0,1,Many had significant flaws.
+CD004572,0,2,"Change in neurological function was assessed in 29 trials, but enough data for analysis was only available in 13 studies, involving 879 treated participants and 909 controls."
+CD004572,0,3,"No overall significant difference was found between the groups, but one subgroup analysis favored treatment."
+CD004572,0,4,"A group of trials suggested a benefit for neuropathic symptoms using a simple yes/no measure, but this was contradicted by other trials that measured symptoms more precisely."
+CD004572,0,5,No overall benefit on nerve function or foot ulcers.
+CD004572,0,7,"Most side effects were rare and mild, but three drugs caused serious reactions leading to their removal from use: severe allergic reactions with sorbinil, high creatinine levels with zenarestat, and liver function changes with tolrestat."
+CD004572,1,8,No significant difference was found between aldose reductase inhibitors and placebo in treating diabetic nerve damage.
+CD008034,0,0,Three trials with 569 patients were found.
+CD008034,0,1,"Due to study limitations, there was a wide range of results for acute and chronic pain in the control groups."
+CD008034,1,7,Both methods are effective with similar low recurrence rates.
+CD008034,1,8,Evaluation shows that preperitoneal repair may cause less or similar pain compared to the Lichtenstein procedure.
+CD008034,1,9,We need high-quality randomized trials to compare different hernia repair techniques and their long-term pain outcomes.
+CD006202,1,2,"Different tooth whitening products and methods, including gels and mouthwashes, were tested over short periods, but the results are not very certain."
+CD006202,2,4,Most comparisons were in small trials with low certainty.
+CD006202,3,6,"Tooth sensitivity and irritation were common side effects, more so with higher active agent concentrations, but they were mild and short-lived."
+CD006202,4,8,Home-based bleaching methods are not proven effective over short periods compared to placebo.
+CD006202,5,10,"RCTs need standardized methods for treatment application, concentration, timing, and duration."
+CD006876,0,0,We included 45 trials (1619 participants) in this review update.
+CD006876,0,1,"Robot-assisted arm training improved daily living activities, arm function, and muscle strength."
+CD006876,1,3,"People who get arm training after a stroke might improve their daily activities, arm use, and muscle strength."
+CD006876,1,4,"The results should be interpreted carefully because there were differences in the training intensity, duration, and amount; type of treatment; participant characteristics; and measurement methods."
+CD006566,0,0,We included two studies from the USA.
+CD006566,0,3,The study looked at two programs: mandatory drug testing and mandatory alcohol testing.
+CD006566,0,4,The third study only looked at mandatory drug testing for truck drivers across the country.
+CD006566,2,7,"Mandatory drug testing was linked to a slight decrease in injuries in one study, but not in the other."
+CD006566,3,9,There's not enough evidence to recommend drug and alcohol testing for occupational drivers to prevent injuries alone.
+CD006566,3,10,Large randomized trials are needed to better understand the effects of interventions for preventing injuries in this workplace.
+CD005051,0,1,No studies reported the effect of whole grain diets on heart disease or stroke.
+CD005051,0,2,All studies reported the effect of whole grain diets on cardiovascular disease risk factors like blood lipids and blood pressure.
+CD005051,1,4,No difference was found between whole grain and control groups for total cholesterol.
+CD005051,2,5,We assessed the evidence quality on cholesterol as low using GRADE.
+CD005051,3,7,Insufficient evidence from trials shows whole grain diets affect heart health or major risk factors like cholesterol and blood pressure.
+CD007113,0,0,We included one trial with 167 women and their babies.
+CD007113,0,4,More frequent monitoring led to a slightly earlier birth by about four days on average.
+CD007113,0,5,Women in the twice-weekly surveillance group were 25% more likely to have labor induced than those in the fortnightly surveillance group.
+CD007113,1,7,More studies are needed to evaluate the effects of current fetal monitoring methods in cases of slow fetal growth.
+CD006751,0,0,No studies on vitamin A or other retinoids were included.
+CD006751,0,1,A randomized study involving 24 CF patients on pancreatic enzyme therapy was included.
+CD006751,0,2,The study compared high-dose and low-dose β-carotene supplements with a placebo.
+CD006751,0,3,"Interpret the low-dose results cautiously, as there was no break after the high-dose period."
+CD006751,1,6,"No significant differences in lung function were found, and no adverse events were reported."
+CD006751,1,8,The study did not report on quality of life or side effects.
+CD006751,2,9,"No studies on vitamin A supplementation for CF patients were found, so no conclusions can be drawn."
+CD006751,2,10,"Due to limitations in the study, no clear conclusions can be drawn about the effects of β-carotene supplementation."
+CD006751,2,11,Follow country-specific guidelines until more data is available.
+CD009730,0,0,We included 40 studies with 1717 participants.
+CD009730,0,1,"The included studies were mostly of poor quality and small, with little reporting."
+CD009730,1,2,"Combining antibiotics led to better lung function overall, but the evidence was of low quality."
+CD009730,1,8,No studies reported on quality of life.
+CD009730,2,9,The evidence for intravenous antibiotics versus placebo is of low quality.
+CD009730,2,10,"No specific antibiotic combination is superior, and there's no evidence that intravenous is better than inhaled or oral routes."
+CD006866,0,0,"Six randomized controlled trials with 1211 participants were eligible; five trials tested oral aciclovir, and one trial with 419 participants tested oral famciclovir."
+CD006866,0,6,Neither treatment had a significantly different rate of side effects compared to placebo.
+CD006866,0,8,No new randomized controlled trials were found in the updated searches in April 2013.
+CD006866,1,9,High-quality evidence shows that oral aciclovir does not significantly reduce the incidence of PHN.
+CD006866,1,10,There's not enough evidence to know if other antiviral drugs can prevent PHN. More well-designed studies are needed.
+CD006866,1,11,"Future trials should focus on pain severity and participant quality of life, and include immunocompromised people."
+CD003749,0,3,Using skew or sagittal flaps for BKA did not show better results than the standard long posterior flap technique.
+CD003749,0,4,A two-stage amputation procedure led to better stump healing than a one-stage procedure for wet gangrene patients.
+CD003749,1,8,"The surgeon's choice of amputation method depends on their experience, the amount of dead tissue, and the location of previous scars."
+CD006055,0,0,Twenty-four trials with 4422 participants were reviewed.
+CD006055,1,5,"Clindamycin was associated with fewer adverse events, while metronidazole was linked to a higher incidence of metallic taste, nausea, and vomiting."
+CD006055,1,7,Oral lactobacillus with metronidazole was more effective than metronidazole alone.
+CD006055,2,12,"Metronidazole caused a metallic taste, nausea, and vomiting."
+CD011384,0,1,Six trials did not report any outcomes of interest.
+CD011384,0,2,The remaining 78 trials excluded 210 participants after randomization.
+CD011384,0,5,The remaining comparisons had fewer patients with necrotising pancreatitis.
+CD011384,0,6,Most trials focused on severe acute pancreatitis or a mix of mild and severe cases (75 trials).
+CD011384,0,7,The risk of bias was unclear or high in most trials.
+CD011384,1,9,Pharmaceutical companies funded 21 trials.
+CD011384,2,13,No differences in short-term death rates were found (low-quality evidence).
+CD011384,3,19,Low-quality evidence shows that none of the drugs studied reduce short-term death risk in acute pancreatitis patients.
+CD012019,0,0,"We included eight studies with 646 participants, most of which had poor quality."
+CD012019,0,3,Biomarkers were assessed in small studies and couldn't be statistically evaluated meaningfully.
+CD012019,0,4,None of the biomarkers met the criteria for a replacement or triage test.
+CD012019,0,5,Three studies found no difference in three biomarkers between women with endometriosis and healthy women.
+CD013603,0,0,The review analyzed 191 papers from 184 studies.
+CD013603,0,3,"Studies included 37 countries, with nearly equal numbers of high-income and low- and middle-income countries."
+CD013603,1,9,The review showed how interventions were fully or partially included in health programs.
+CD013603,1,11,"Healthcare workers involved in integration interventions included policymakers, managers, clinicians, allied healthcare professionals, lay healthcare workers, and support staff."
+CD013603,1,12,We identified the range of client target groups.
+CD013603,2,13,"This review summarizes the variety in qualitative studies about healthcare workers' views on integrating primary healthcare, showing differences in country, study type, client and worker populations, and intervention methods."
+CD013603,2,14,Researchers and decision-makers need to understand how different designs and contexts of PHC integration interventions affect healthcare workers' impact on PHC integration.
+CD013603,2,15,"Simplified sentence:
+
+Classifying studies by their focus, scope, and other factors can help researchers understand the literature and identify questions for future research."
+CD010261,0,0,"We included three trials that compared intramedullary nailing with plating in 213 participants, with data from 173 participants, 112 of whom were male."
+CD010261,0,2,No trials compared surgery to non-surgical treatment.
+CD010261,0,4,"The evidence quality was very low for all outcomes, indicating high uncertainty about the estimates."
+CD010261,2,10,There's not enough evidence to make clear decisions about surgery for distal tibial metaphyseal fractures in adults.
+CD010261,2,11,"The available evidence found no significant differences in function, pain, need for re-operation, or risk of complications between nailing and plating."
+CD010261,3,12,Future updates will be informed by two ongoing trials comparing nailing and plating.
+CD010261,3,13,"More randomized trials are needed, but first, research should identify important questions."
+CD007037,0,0,We found four new studies for the review; now there are seven studies with 420 participants.
+CD007037,0,1,Small studies with 20-30 children and two larger studies with 80 children showed that beta-blocker therapy improved congestive heart failure.
+CD007037,0,2,A larger study with 161 participants showed no benefit over placebo in heart failure outcomes.
+CD007037,0,4,"No significant side effects were reported with beta-blockers, except for one case of complete heart block."
+CD007037,2,8,There is not enough evidence to support or discourage the use of beta-blockers in children with heart failure.
+CD007037,2,9,Children with heart failure might benefit from beta-blocker treatment.
+CD003626,0,0,Eight trials compared ursodeoxycholic acid with placebo or no treatment (592 patients).
+CD003626,0,1,"The eight randomized clinical trials have a high risk of bias.
+
+Output: Eight randomized clinical trials have a high risk of bias."
+CD003626,0,3,The trials used a range of low to high doses of ursodeoxycholic acid.
+CD003626,0,6,"Ursodeoxycholic acid was safe and well tolerated by patients with primary sclerosing cholangitis.
+
+
+(Note: The output is identical to the input as the instruction was to simplify the sentence, but the sentence was already in a simplified form. The task seems to be a bit misleading as it asks for a simplification that doesn't change the original sentence.)"
+CD012216,1,1,Progression from MCI to ADD was evaluated in 448 participants.
+CD012216,1,2,The studies reported data on 401 participants with 1.6 years of follow-up and in 47 participants with three years of follow-up.
+CD012216,3,6,Two studies were considered at high risk of bias.
+CD012216,4,7,Progression from MCI to ADD in those with a follow-up of two to less than four years had a sensitivity of 67% and a specificity of 71% by visual assessment.
+CD012216,5,8,"Progression from MCI to ADD in those with a follow-up of less than two years had a sensitivity of 89% and a specificity of 58% by visual assessment, and a sensitivity of 87% and a specificity of 51% by quantitative assessment by SUVR (n = 401, 1 study)."
+CD012216,7,10,MCI to other dementias; no info on progression.
+CD012216,8,11,We cannot recommend routine use of 18F-florbetapir PET in clinical practice to predict progression from MCI to ADD due to poor specificity and limited data.
+CD003150,0,1,All participants had dementia and were in institutional care facilities.
+CD003150,0,3,"The fragrances used were lavender (eight studies); lemon balm (four studies); lavender and lemon balm, lavender and orange, and cedar extracts (one study each)."
+CD003150,0,7,Ten trials used different scales to measure agitation.
+CD003150,0,8,"Four out of five trials showed no significant effect on agitation, but one trial found aromatherapy beneficial."
+CD003150,0,11,"Four reported significant benefit from aromatherapy, one reported no significant effect."
+CD003150,0,12,Adverse events were not reported in most trials.
+CD003150,0,13,Output: Only two trials assessed each secondary outcome.
+CD003150,0,14,No benefit was found for these outcomes.
+CD003150,1,19,Results from the other studies varied.
+CD003150,1,20,Harms were poorly reported in the studies.
+CD006991,0,0,Four studies (231 participants) are included in the review.
+CD006991,0,2,The studies compared different surgical methods and various steroid and antibiotic treatments.
+CD006991,2,11,Two studies reported endoscopic scores.
+CD006991,2,12,"One study compared ESS with systemic steroids and found a large effect in the surgical group, with a mean difference of -1.5 on a scale from 0 (no polyposis) to 3 (severe polyposis)."
+CD006991,2,13,No difference was found between the two groups in the study (ESS plus topical steroid versus antibiotics plus high-dose topical steroid).
+CD006991,2,15,No differences were found in objective measurements or olfactory tests in those studies where they were measured.
+CD006991,4,18,The evidence on surgery vs. medical treatment for chronic rhinosinusitis with nasal polyps is of very low quality.
+CD006991,5,21,"Further research is justified to investigate this problem, which has significant implications for quality of life and healthcare service usage."
+CD007720,0,0,"We included 17 RCTs with 2264 participants; 13 RCTs had 1954 adults, and four RCTs had 310 children."
+CD007720,0,1,"This update added 12 new studies, removed one previously included study, and removed five new trials."
+CD007720,1,3,All trials included only inpatients with pneumonia acquired in the community.
+CD007720,2,9,"Corticosteroids shortened the time to recovery, hospital and ICU stays, and reduced the risk of respiratory failure or shock and pneumonia complications."
+CD007720,3,10,Corticosteroids in children with bacterial pneumonia reduced the rate of early clinical failure and the time to recovery.
+CD007720,5,14,Corticosteroid therapy lowered illness rates but not death rates in adults and children with mild to moderate pneumonia.
+CD007720,5,15,"Corticosteroid therapy had more side effects, mainly high blood sugar, but the risks didn't seem greater than the benefits."
+CD007641,0,5,Self-management education may improve knowledge in cystic fibrosis patients but not in their parents or caregivers.
+CD007641,0,6,Self-management education may slightly improve behaviors in both patients and caregivers.
+CD007641,1,7,The evidence from this review is not enough to make strong conclusions about the effects of self-management education for cystic fibrosis.
+CD007641,1,8,More trials are needed to see how self-management education affects health and behavior in people with cystic fibrosis and their caregivers.
+CD007795,0,0,"A trial with 38,546 subjects comparing vaccine and placebo met our criteria."
+CD007795,0,3,The vaccine reduced the occurrence of herpes zoster but didn't show effectiveness in preventing postherpetic neuralgia.
+CD007795,1,6,"There's not enough evidence from specialized trials to prove that the vaccine prevents postherpetic neuralgia, but it may be effective and safe for preventing herpes zoster in adults over 60."
+CD009577,0,0,We included six randomized controlled trials with a total of 3753 participants and graded the quality as moderate.
+CD009577,0,1,All studies included women of reproductive age (18-41) undergoing IVF/ICSI who needed COS.
+CD009577,0,4,Lower doses of long-acting FSH were associated with a lower live birth rate compared to daily FSH.
+CD009577,0,5,No difference in live births was found between groups in the medium dose subgroup.
+CD009577,0,6,No difference in pregnancy rates or complications was found between the groups.
+CD009577,1,7,Medium dose long-acting FSH is a safe and equally effective treatment for women with unexplained subfertility compared to daily FSH.
+CD009577,1,8,Reduced live birth rate in women on low-dose long-acting FSH.
+CD012301,0,0,Five studies met the criteria.
+CD012301,1,2,Extended-field radiotherapy probably reduces death risk and para-aortic lymph node recurrence compared to pelvic radiotherapy alone.
+CD012301,2,3,Women given pelvic chemoradiotherapy probably had a lower risk of death and disease progression compared to those given extended-field radiotherapy.
+CD012301,2,4,Participants given extended-field RT may have a lower risk of lymph node recurrence and severe adverse events.
+CD012301,2,5,No clear differences in severe adverse events were found between groups (moderate certainty).
+CD012301,3,7,No clear differences were found between the groups in the risks of lymph node recurrence and severe adverse events.
+CD012301,4,8,Extended-field radiation therapy probably improves survival and lowers the chance of lymph node recurrence.
+CD012301,4,9,"Pelvic radiation alone is no longer considered good treatment, so this result doesn't apply to current care standards."
+CD012301,4,10,"Simplified sentence:
+
+Pelvic CRT may improve survival rates and delay disease progression compared to extended-field RT, but it could also lead to more recurrences near the aorta and immediate side effects."
+CD012301,4,11,"Extended-field radiation may improve survival, but the results are uncertain."
+CD011968,0,0,We included four trials (three randomized controlled trials and one cross-over trial) with 139 participants.
+CD011968,0,1,The result was the same as the 2019 review.
+CD011968,0,7,Decrease in elbow spasticity was seen at the end of the study when comparing real rPMS with rehab to fake rPMS with rehab.
+CD011968,0,10,We judged the evidence certainty as low due to small study sample sizes.
+CD011968,1,11,There's not enough evidence to make any conclusions about using rPMS for stroke patients routinely.
+CD011968,1,12,More large trials are needed to show strong evidence for rPMS after stroke.
+CD009467,0,0,"Our search found 17 records on 11 studies with 297,994 participants; these studies looked at school performance, sleep quality and quantity, mental health, attendance, and alertness."
+CD009467,1,4,"Four studies looked at whether starting school later affects grades, with mixed findings."
+CD009467,1,5,Six studies found that later school start times lead to more sleep.
+CD009467,1,6,A study found that later school start times were linked to fewer depressive symptoms.
+CD009467,1,10,We cannot draw firm conclusions about the adverse effects at this time.
+CD010664,0,0,We included 10 randomized trials (836 participants) in this review.
+CD010664,1,2,The evidence quality for CBT effects on chronic NP patients is low to moderate.
+CD010664,1,6,Low-quality evidence showed that adding CBT to another treatment did not change pain or disability outcomes at short-term follow-up.
+CD010664,3,8,None of the studies reported adverse effects.
+CD010664,4,9,"CBT was found to be more effective for short-term neck pain relief compared to no treatment, but the results were not clinically meaningful."
+CD010664,4,10,"Comparing CBT alone, CBT with another intervention, and other interventions alone showed no differences."
+CD004716,0,1,The review now includes 24 studies with 2126 participants.
+CD004716,0,2,The evidence was of very low quality.
+CD004716,1,3,"No significant differences were found between supportive therapy and standard care in terms of relapse, hospitalization, and general functioning."
+CD004716,3,8,"Limited data compared supportive therapy with family therapy and psychoeducation, and no studies showed important changes in general functioning."
+CD004716,4,11,Larger trials should focus on supportive therapy as the main treatment.

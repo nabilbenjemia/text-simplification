@@ -3,3 +3,4 @@ archive/
 .venv/
 .hf_cache/
 logs/old/*
+logs/*
