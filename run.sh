@@ -1,18 +1,19 @@
 #!/bin/bash
-#SBATCH --partition=lrz-hgx-h100-94x4 
+#SBATCH --partition=lrz-hgx-h100-94x4
 #SBATCH --gres=gpu:1
 #SBATCH --cpus-per-task=8
 #SBATCH --mem=32G
 #SBATCH --time=02:00:00
-#SBATCH --output=logs/%x_%j.out
+#SBATCH --output=logs/finetuning/%x_%j.out
 
 set -e
 
 cd "$SLURM_SUBMIT_DIR"
 
-mkdir -p logs
+mkdir -p logs/finetuning
 
 MODEL_NAME="$1"
+ADAPTER_PATH="$2"
 
 if [ -z "$MODEL_NAME" ]; then
     echo "Usage: sbatch run.sh <model_name>"
@@ -26,4 +27,4 @@ export TRANSFORMERS_CACHE="$HF_HOME"
 
 source "$SLURM_SUBMIT_DIR/.venv/bin/activate"
 
-python src/run_model.py "$MODEL_NAME"
+python src/evaluation/run_model.py "$MODEL_NAME" "$ADAPTER_PATH"

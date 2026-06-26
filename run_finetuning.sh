@@ -1,10 +1,10 @@
 #!/bin/bash
-#SBATCH --partition=lrz-dgx-1-p100x8
+#SBATCH --partition=lrz-hgx-a100-80x4
 #SBATCH --gres=gpu:1
 #SBATCH --cpus-per-task=8
 #SBATCH --mem=32G
-#SBATCH --time=00:10:00
-#SBATCH --output=logs/FINE_TUNING_2_%x_%j.out
+#SBATCH --time=06:00:00
+#SBATCH --output=logs/FINE_TUNING_ALL_%x_%j.out
 
 set -e
 
