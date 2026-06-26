@@ -11,9 +11,9 @@ import time
 
 logging.set_verbosity_error()
 
-BASE_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+BASE_DIR = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 
-def main(model_name):
+def main(model_name, adapter_path=None):
     start_time = time.time()
     model_info = next((m for m in models if m["name"] == model_name), None)
 
@@ -23,8 +23,10 @@ def main(model_name):
     print("Model type:", model_info["type"])
 
     print(f"\n🚀 Loading model: {model_name}, from type: {model_info['type']}")
+    
+    print(f"Adapter path: {adapter_path}" if adapter_path else "No adapter path provided.")
 
-    tokenizer, model = load_model(model_info)
+    tokenizer, model = load_model(model_info, adapter_path)
 
     device = "cuda" if torch.cuda.is_available() else "cpu"
     model.eval()
@@ -53,6 +55,7 @@ def main(model_name):
 
 if __name__ == "__main__":
     if len(sys.argv) < 2:
-        raise ValueError("Usage: python run_model.py <model_name>")
+        raise ValueError("Usage: python run_model.py <model_name> [<adapter_path>]")
     model_name = sys.argv[1]
-    main(model_name)
+    adapter_path = sys.argv[2] if len(sys.argv) > 2 else None
+    main(model_name, adapter_path)

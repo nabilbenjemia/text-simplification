@@ -3,9 +3,10 @@ from transformers import (
     AutoModelForCausalLM,
     AutoModelForSeq2SeqLM
 )
+from peft import PeftModel
 import torch
 
-def load_model(model_info):
+def load_model(model_info, adapter_path=None):
     tokenizer = AutoTokenizer.from_pretrained(
         model_info["name"],
         trust_remote_code=True,
@@ -29,5 +30,9 @@ def load_model(model_info):
             low_cpu_mem_usage=True,
             trust_remote_code=True
         )
+
+    if adapter_path:
+        print(f"Loading LoRA adapter from: {adapter_path}")
+        model = PeftModel.from_pretrained(model, adapter_path)
 
     return tokenizer, model

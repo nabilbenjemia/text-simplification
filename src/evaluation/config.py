@@ -35,6 +35,11 @@ models = [
         "type": "causal",
         "family": "qwen"
     },
+    {
+        "name": "Qwen/Qwen3.5-2B",
+        "type": "causal",
+        "family": "qwen"
+    },
 
     # -------------------------
     # 🟣 Compact Phi model (optional strong baseline)

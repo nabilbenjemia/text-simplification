@@ -31,9 +31,10 @@ def evaluate_model(tokenizer, model, model_name, model_type, df, device="cpu", m
     # build dataset FIRST
     # -------------------------
     for i in range(len(df)): 
-        input_sentence = df.iloc[i]["complex"]
+        row = df.iloc[i]
+        input_sentence = row["complex"]
 
-        raw_ref = ast.literal_eval(df.iloc[i]["simple"])
+        raw_ref = ast.literal_eval(row["simple"])
         if isinstance(raw_ref, list):
             reference = raw_ref[0] if len(raw_ref) > 0 else None
         else:
@@ -49,9 +50,9 @@ def evaluate_model(tokenizer, model, model_name, model_type, df, device="cpu", m
         references.append(reference)
 
         prediction_rows.append({
-            "pair_id": df.iloc[i]["pair_id"],
-            "para_id": df.iloc[i]["para_id"],
-            "sent_id": df.iloc[i]["sent_id"],
+            "pair_id": row["pair_id"],
+            "para_id": row["para_id"],
+            "sent_id": row["sent_id"],
             "prediction": output
         })
 
@@ -99,6 +100,7 @@ def evaluate_model(tokenizer, model, model_name, model_type, df, device="cpu", m
         predictions,
         references,
         lang="en",
+        model_type="distilroberta-base",
         device=device
     )
 
