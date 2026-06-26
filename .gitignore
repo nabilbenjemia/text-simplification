@@ -6,3 +6,4 @@ logs/old/*
 logs/*
 src/finetuning/__pycache__
 src/finetuning/outputs/*
+src/evaluation/__pycache__

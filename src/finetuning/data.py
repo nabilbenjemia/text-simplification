@@ -1,4 +1,3 @@
-from pathlib import Path
 import pandas as pd
 import ast
 
@@ -12,22 +11,26 @@ def load_data(data_path):
 
     df = df[df["label"] == "rephrase"]
 
-    # keep only needed columns
-    df = df[["complex", "simple"]]
+    df = df[["complex", "simple"]].copy()
 
-    # convert string list → real list
-    df["simple"] = df["simple"].apply(ast.literal_eval)
+    def safe_parse(x):
+        if isinstance(x, str):
+            try:
+                x = ast.literal_eval(x)
+            except:
+                return x  # already a string
+        if isinstance(x, list):
+            return x[0].strip()
+        return str(x).strip()
 
-    # convert ["sentence"] → "sentence"
-    df["simple"] = df["simple"].apply(lambda x: x[0].strip())
+    df["simple"] = df["simple"].apply(safe_parse)
 
-    # rename for training
     df = df.rename(columns={
         "complex": "source",
         "simple": "target"
     })
 
+    df["source"] = df["source"].astype(str)
+    df["target"] = df["target"].astype(str)
+
     return df
-
-
-load_data("../../data/cochraneauto_sents_train.csv")
