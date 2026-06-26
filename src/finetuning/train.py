@@ -26,35 +26,15 @@ def main():
     )
 
     logger = logging.getLogger(__name__)
-
-    # =========================
-    # LOAD DATA
-    # =========================
-    logger.info("Loading datasets...")
-    
-    train_df = load_data(config.TRAIN_PATH).head(2) #TODO: remove head() for full training
-    val_df = load_data(config.VAL_PATH).head(2) #TODO: remove head() for full training
-    test_df = load_data(config.TEST_PATH).head(2) #TODO: remove head() for full training
-    
-    logger.info(f"Train size: {len(train_df)}")
-    logger.info(f"Val size: {len(val_df)}")
-    logger.info(f"Test size: {len(test_df)}")
-
-    train_dataset = Dataset.from_pandas(train_df).map(
-        tokenize_function,
-        remove_columns=train_df.columns
-    )
-
-    val_dataset = Dataset.from_pandas(val_df).map(
-        tokenize_function,
-        remove_columns=val_df.columns
-    )
-
-    test_dataset = Dataset.from_pandas(test_df).map(
-        tokenize_function,
-        remove_columns=test_df.columns
-    )
-    
+    logger.info("Starting training script...")
+    logger.info(f"Using model: {config.MODEL_NAME}")
+    logger.info(f"Learning rate: {config.LR}")
+    logger.info(f"Batch size: {config.BATCH_SIZE}")
+    logger.info(f"Gradient accumulation steps: {config.GRAD_ACCUM}")
+    logger.info(f"Max sequence length: {config.MAX_LENGTH}")
+    logger.info(f"Using bf16: {config.USE_BF16}")
+    logger.info(f"Epochs: {config.EPOCHS}")
+    logger.info(f"Output directory: {config.OUTPUT_DIR}")
 
     # =========================
     # TOKENIZER
@@ -63,6 +43,39 @@ def main():
     tokenizer.pad_token = tokenizer.eos_token
 
     logger.info("Tokenization completed")
+    
+    # =========================
+    # LOAD DATA
+    # =========================
+    logger.info("Loading datasets...")
+    
+    train_df = load_data(config.TRAIN_PATH)
+    val_df = load_data(config.VAL_PATH)
+    test_df = load_data(config.TEST_PATH)
+    
+    logger.info(f"Train size: {len(train_df)}")
+    logger.info(f"Val size: {len(val_df)}")
+    logger.info(f"Test size: {len(test_df)}")
+
+    train_dataset = Dataset.from_dict({
+    "source": train_df["source"].astype(str).tolist(),
+    "target": train_df["target"].astype(str).tolist()
+    }).map(lambda x: tokenize_function(x, tokenizer),
+    remove_columns=["source", "target"])
+
+    val_dataset = Dataset.from_dict({
+        "source": val_df["source"].astype(str).tolist(),
+        "target": val_df["target"].astype(str).tolist()
+    }).map(lambda x: tokenize_function(x, tokenizer),
+    remove_columns=["source", "target"])
+
+    test_dataset = Dataset.from_dict({
+        "source": test_df["source"].astype(str).tolist(),
+        "target": test_df["target"].astype(str).tolist()
+    }).map(lambda x: tokenize_function(x, tokenizer),
+    remove_columns=["source", "target"])
+    
+
     logger.info(f"Sample input_ids length: {len(train_dataset[0]['input_ids'])}")
     # =========================
     # MODEL
@@ -108,7 +121,7 @@ def main():
         save_steps=config.SAVE_STEPS,
         eval_steps=config.EVAL_STEPS,
 
-        evaluation_strategy="steps",
+        eval_strategy="steps",
         save_strategy="steps",
 
         bf16=config.USE_BF16,
@@ -116,7 +129,9 @@ def main():
 
         dataloader_num_workers=config.DATALOADER_WORKERS,
         report_to="none",
-        save_total_limit=config.SAVE_TOTAL_LIMIT
+        save_total_limit=config.SAVE_TOTAL_LIMIT,
+        
+        disable_tqdm=True
     )
 
     # =========================
@@ -126,8 +141,7 @@ def main():
         model=model,
         args=training_args,
         train_dataset=train_dataset,
-        eval_dataset=val_dataset,
-        tokenizer=tokenizer
+        eval_dataset=val_dataset
     )
 
     # =========================
