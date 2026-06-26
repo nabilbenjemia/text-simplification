@@ -1,6 +1,6 @@
 torch==2.5.1
 
-transformers==4.40.0
+transformers==5.12.1
 datasets==2.19.0
 peft==0.10.0
 accelerate==0.29.0

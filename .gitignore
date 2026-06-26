@@ -4,3 +4,5 @@ archive/
 .hf_cache/
 logs/old/*
 logs/*
+src/finetuning/__pycache__
+src/finetuning/outputs/*
