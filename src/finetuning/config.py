@@ -1,41 +1,39 @@
 # config.py
 
-# =========================
 # MODEL
-# =========================
 MODEL_NAME = "Qwen/Qwen3.5-2B"
 
-# =========================
-# PATHS
-# =========================
+
+# Paths
 DATA_PATH = "../../data/cochraneauto_sents_train.csv"
-OUTPUT_DIR = "./outputs/qwen3.5-lora-3epoch-LR5e-5-batch4-gradaccum4-maxlen256"
+OUTPUT_DIR = None  # Set this to your desired output directory for saving models and logs
 TRAIN_PATH = "../../data/cochraneauto_sents_train.csv"
 VAL_PATH = "../../data/cochraneauto_sents_val.csv"
 TEST_PATH = "../../data/cochraneauto_sents_test.csv"
 
-# =========================
-# TRAINING
-# =========================
-MAX_LENGTH = 256
-
+# training
 BATCH_SIZE = 4
-GRAD_ACCUM = 4
-
+GRAD_ACCUM_STEPS = 4
+EPOCHS = 2
 LR = 5e-5
-EPOCHS = 3
+MAX_LENGTH = 512
 
-# =========================
-# HARDWARE
-# =========================
+# system
+DATALOADER_WORKERS = 2
 USE_BF16 = True
 
-DATALOADER_WORKERS = 4
+# logging
+LOGGING_STEPS = 20
 
-# =========================
-# LOGGING / SAVING
-# =========================
-LOGGING_STEPS = 10
-SAVE_STEPS = 500
-EVAL_STEPS = 500
-SAVE_TOTAL_LIMIT = 2
+# gradient clipping
+MAX_GRAD_NORM = 1.0
+
+# scheduler
+SCHEDULER_TYPE = "cosine"
+WARMUP_RATIO = 0.05
+
+# LoRA
+LORA_R = 8
+LORA_ALPHA = 16
+LORA_DROPOUT = 0.05
+LORA_TARGET_MODULES = ["q_proj", "k_proj", "v_proj", "o_proj"]

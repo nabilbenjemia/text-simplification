@@ -1,21 +1,49 @@
 import torch
+import time
+import logging
+
+from torch.utils.data import DataLoader
+from torch.optim import AdamW
 from transformers import (
     AutoModelForCausalLM,
     AutoTokenizer,
-    TrainingArguments,
-    Trainer
+    get_scheduler
 )
 from peft import LoraConfig, get_peft_model
-from datasets import Dataset
 
 import config
 from data import load_data
 from dataset_builder import tokenize_function
 
-import logging
-import time
 
+# ==========================================================
+# COLLATE FUNCTION (IMPORTANT FIX)
+# ==========================================================
+def collate_fn(batch):
+    return {
+        k: torch.tensor([item[k] for item in batch])
+        for k in batch[0]
+    }
+
+
+# ==========================================================
+# MAIN
+# ==========================================================
 def main():
+
+    # =========================
+    # OUTPUT DIR (runtime safe)
+    # =========================
+    config.OUTPUT_DIR = (
+        f"./outputs/qwen3.5-lora-{config.EPOCHS}epoch-"
+        f"LR{config.LR}-bs{config.BATCH_SIZE}-"
+        f"gradacc{config.GRAD_ACCUM_STEPS}-"
+        f"maxlen{config.MAX_LENGTH}"
+    )
+
+    # =========================
+    # LOGGING
+    # =========================
     logging.basicConfig(
         level=logging.INFO,
         format="%(asctime)s | %(levelname)s | %(message)s",
@@ -26,15 +54,20 @@ def main():
     )
 
     logger = logging.getLogger(__name__)
-    logger.info("Starting training script...")
-    logger.info(f"Using model: {config.MODEL_NAME}")
-    logger.info(f"Learning rate: {config.LR}")
+
+    logger.info("Starting manual training script...")
+    logger.info(f"Model: {config.MODEL_NAME}")
+    logger.info(f"LR: {config.LR}")
     logger.info(f"Batch size: {config.BATCH_SIZE}")
-    logger.info(f"Gradient accumulation steps: {config.GRAD_ACCUM}")
-    logger.info(f"Max sequence length: {config.MAX_LENGTH}")
-    logger.info(f"Using bf16: {config.USE_BF16}")
+    logger.info(f"Gradient accumulation steps: {config.GRAD_ACCUM_STEPS}")
     logger.info(f"Epochs: {config.EPOCHS}")
-    logger.info(f"Output directory: {config.OUTPUT_DIR}")
+    logger.info(f"Max length: {config.MAX_LENGTH}")
+    logger.info(f"BF16: {config.USE_BF16}")
+
+    # =========================
+    # DEVICE
+    # =========================
+    device = torch.device("cuda" if torch.cuda.is_available() else "cpu")
 
     # =========================
     # TOKENIZER
@@ -42,123 +75,185 @@ def main():
     tokenizer = AutoTokenizer.from_pretrained(config.MODEL_NAME, use_fast=True)
     tokenizer.pad_token = tokenizer.eos_token
 
-    logger.info("Tokenization completed")
-    
+    logger.info("Tokenizer loaded")
+
     # =========================
-    # LOAD DATA
+    # DATA
     # =========================
-    logger.info("Loading datasets...")
-    
+    logger.info("Loading data...")
+
     train_df = load_data(config.TRAIN_PATH)
     val_df = load_data(config.VAL_PATH)
-    test_df = load_data(config.TEST_PATH)
-    
+
     logger.info(f"Train size: {len(train_df)}")
     logger.info(f"Val size: {len(val_df)}")
-    logger.info(f"Test size: {len(test_df)}")
 
-    train_dataset = Dataset.from_dict({
-    "source": train_df["source"].astype(str).tolist(),
-    "target": train_df["target"].astype(str).tolist()
-    }).map(lambda x: tokenize_function(x, tokenizer),
-    remove_columns=["source", "target"])
+    train_dataset = [
+        tokenize_function(
+            {"source": s, "target": t},
+            tokenizer,
+            max_length=config.MAX_LENGTH
+        )
+        for s, t in zip(train_df["source"], train_df["target"])
+    ]
 
-    val_dataset = Dataset.from_dict({
-        "source": val_df["source"].astype(str).tolist(),
-        "target": val_df["target"].astype(str).tolist()
-    }).map(lambda x: tokenize_function(x, tokenizer),
-    remove_columns=["source", "target"])
+    val_dataset = [
+        tokenize_function(
+            {"source": s, "target": t},
+            tokenizer,
+            max_length=config.MAX_LENGTH
+        )
+        for s, t in zip(val_df["source"], val_df["target"])
+    ]
 
-    test_dataset = Dataset.from_dict({
-        "source": test_df["source"].astype(str).tolist(),
-        "target": test_df["target"].astype(str).tolist()
-    }).map(lambda x: tokenize_function(x, tokenizer),
-    remove_columns=["source", "target"])
-    
+    # =========================
+    # DATALOADERS
+    # =========================
+    train_loader = DataLoader(
+        train_dataset,
+        batch_size=config.BATCH_SIZE,
+        shuffle=True,
+        num_workers=config.DATALOADER_WORKERS,
+        collate_fn=collate_fn
+    )
 
-    logger.info(f"Sample input_ids length: {len(train_dataset[0]['input_ids'])}")
+    val_loader = DataLoader(
+        val_dataset,
+        batch_size=config.BATCH_SIZE,
+        shuffle=False,
+        num_workers=config.DATALOADER_WORKERS,
+        collate_fn=collate_fn
+    )
+
+    logger.info("DataLoaders ready")
+
     # =========================
     # MODEL
     # =========================
     model = AutoModelForCausalLM.from_pretrained(
         config.MODEL_NAME,
-        device_map="auto",
         torch_dtype=torch.bfloat16 if config.USE_BF16 else torch.float16
     )
-    logger.info("Loading model completed")
+
+    logger.info("Model loaded")
 
     # =========================
     # LORA
     # =========================
     lora_config = LoraConfig(
-        r=8,
-        lora_alpha=16,
-        lora_dropout=0.05,
+        r=config.LORA_R,
+        lora_alpha=config.LORA_ALPHA,
+        lora_dropout=config.LORA_DROPOUT,
         bias="none",
         task_type="CAUSAL_LM",
-        target_modules=["q_proj", "k_proj", "v_proj", "o_proj"]
+        target_modules=config.LORA_TARGET_MODULES
     )
 
     model = get_peft_model(model, lora_config)
-    logger.info("LoRA applied successfully")
-    logger.info("Trainable parameters after LoRA:")
-    logger.info(model.print_trainable_parameters())
+    model.print_trainable_parameters()
+
+    model.to(device)
 
     # =========================
-    # TRAINING ARGS
+    # OPTIMIZER
     # =========================
-    training_args = TrainingArguments(
-        output_dir=config.OUTPUT_DIR,
+    optimizer = AdamW(model.parameters(), lr=config.LR)
 
-        per_device_train_batch_size=config.BATCH_SIZE,
-        per_device_eval_batch_size=config.BATCH_SIZE,
-        gradient_accumulation_steps=config.GRAD_ACCUM,
+    # =========================
+    # SCHEDULER
+    # =========================
+    total_steps = len(train_loader) * config.EPOCHS
 
-        learning_rate=config.LR,
-        num_train_epochs=config.EPOCHS,
-
-        logging_steps=config.LOGGING_STEPS,
-        save_steps=config.SAVE_STEPS,
-        eval_steps=config.EVAL_STEPS,
-
-        eval_strategy="steps",
-        save_strategy="steps",
-
-        bf16=config.USE_BF16,
-        fp16=not config.USE_BF16,
-
-        dataloader_num_workers=config.DATALOADER_WORKERS,
-        report_to="none",
-        save_total_limit=config.SAVE_TOTAL_LIMIT,
-        
-        disable_tqdm=True
+    scheduler = get_scheduler(
+        name=config.SCHEDULER_TYPE,
+        optimizer=optimizer,
+        num_warmup_steps=int(config.WARMUP_RATIO * total_steps),
+        num_training_steps=total_steps
     )
 
     # =========================
-    # TRAINER
-    # =========================
-    trainer = Trainer(
-        model=model,
-        args=training_args,
-        train_dataset=train_dataset,
-        eval_dataset=val_dataset
-    )
-
-    # =========================
-    # TRAIN
+    # TRAINING LOOP
     # =========================
     logger.info("Starting training...")
+
+    global_step = 0
     start_time = time.time()
-    trainer.train()
+
+    for epoch in range(config.EPOCHS):
+
+        model.train()
+        epoch_loss = 0
+
+        logger.info(f"Epoch {epoch+1}/{config.EPOCHS}")
+
+        for step, batch in enumerate(train_loader):
+
+            # move batch to device (FIXED)
+            batch = {k: v.to(device) for k, v in batch.items()}
+
+            outputs = model(
+                input_ids=batch["input_ids"],
+                attention_mask=batch["attention_mask"],
+                labels=batch["labels"]
+            )
+
+            loss = outputs.loss
+            loss.backward()
+
+            # gradient clipping
+            torch.nn.utils.clip_grad_norm_(
+                model.parameters(),
+                config.MAX_GRAD_NORM
+            )
+
+            optimizer.step()
+            scheduler.step()
+            optimizer.zero_grad()
+
+            epoch_loss += loss.item()
+            global_step += 1
+
+            if global_step % config.LOGGING_STEPS == 0:
+                logger.info(f"Step {global_step} | Loss: {loss.item():.4f}")
+
+        avg_loss = epoch_loss / len(train_loader)
+        logger.info(f"Epoch {epoch+1} training loss: {avg_loss:.4f}")
+
+        # =========================
+        # VALIDATION
+        # =========================
+        model.eval()
+        val_loss = 0
+
+        with torch.no_grad():
+            for batch in val_loader:
+
+                batch = {k: v.to(device) for k, v in batch.items()}
+
+                outputs = model(
+                    input_ids=batch["input_ids"],
+                    attention_mask=batch["attention_mask"],
+                    labels=batch["labels"]
+                )
+
+                val_loss += outputs.loss.item()
+
+        val_loss /= len(val_loader)
+        logger.info(f"Epoch {epoch+1} validation loss: {val_loss:.4f}")
+
     end_time = time.time()
-    logger.info(f"✅ Training completed in {end_time - start_time:.2f} seconds")
+
+    logger.info(f"Training finished in {(end_time - start_time)/60:.2f} minutes")
 
     # =========================
-    # SAVE
+    # SAVE MODEL
     # =========================
-    trainer.save_model(config.OUTPUT_DIR)
+    model.save_pretrained(config.OUTPUT_DIR)
     tokenizer.save_pretrained(config.OUTPUT_DIR)
 
+    logger.info(f"Model saved to {config.OUTPUT_DIR}")
 
+
+# ==========================================================
 if __name__ == "__main__":
     main()

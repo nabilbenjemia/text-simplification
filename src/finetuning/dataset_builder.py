@@ -2,38 +2,57 @@ from transformers import AutoTokenizer
 
 model_name = "Qwen/Qwen3.5-2B"
 
-def format_example(complex_text, simple_text):
-    return  f"""<|im_start|>user
-            Simplify this scientific sentence:
-            {complex_text}
-            <|im_end|>
-            <|im_start|>assistant
-            {simple_text}
-            <|im_end|>"""
+def build_messages(text):
+    return [
+        {
+            "role": "system",
+            "content": (
+                "You are a biomedical text simplification assistant. "
+                "Rewrite the sentence in plain language while preserving meaning."
+            ),
+        },
+        {
+            "role": "user",
+            "content": text,
+        },
+    ]
 
 
 def tokenize_function(example, tokenizer, max_length=512):
-    text = format_example(example["source"], example["target"])
 
-    # split manually
-    user_part, assistant_part = text.split("<|im_start|>assistant")
+    messages = build_messages(example["source"])
 
-    full = tokenizer(
-        text,
+    prompt = tokenizer.apply_chat_template(
+        messages,
+        tokenize=False,
+        add_generation_prompt=True
+    )
+
+    full_text = prompt + example["target"] + tokenizer.eos_token
+
+    tokenized = tokenizer(
+        full_text,
         truncation=True,
         max_length=max_length,
         padding="max_length"
     )
 
-    labels = full["input_ids"].copy()
+    input_ids = tokenized["input_ids"]
+    attention_mask = tokenized["attention_mask"]
 
-    user_tokens = tokenizer(
-        user_part,
-        add_special_tokens=False
+    labels = input_ids.copy()
+
+    prompt_ids = tokenizer(
+        prompt,
+        add_special_tokens=False,
+        truncation=True,
+        max_length=max_length
     )["input_ids"]
 
-    # mask user part
-    labels[:len(user_tokens)] = [-100] * len(user_tokens)
+    prompt_len = len(prompt_ids)
+
+    # mask prompt (no loss on instruction)
+    labels[:prompt_len] = [-100] * prompt_len
 
     # mask padding
     labels = [
@@ -42,7 +61,7 @@ def tokenize_function(example, tokenizer, max_length=512):
     ]
 
     return {
-        "input_ids": full["input_ids"],
-        "attention_mask": full["attention_mask"],
+        "input_ids": input_ids,
+        "attention_mask": attention_mask,
         "labels": labels
     }
