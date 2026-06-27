@@ -1,5 +1,5 @@
 #!/bin/bash
-#SBATCH --partition=lrz-hpe-p100x4
+#SBATCH --partition=lrz-hgx-h100-94x4
 #SBATCH --gres=gpu:1
 #SBATCH --cpus-per-task=8
 #SBATCH --mem=32G
@@ -22,9 +22,21 @@ fi
 
 echo "🚀 Running model: $MODEL_NAME"
 
-export HF_HOME="$SLURM_SUBMIT_DIR/.hf_cache/$SLURM_JOB_ID"
-mkdir -p "$HF_HOME"
-unset TRANSFORMERS_CACHE
+CACHE_DIR="$SLURM_SUBMIT_DIR/.hf_cache"
+
+mkdir -p "$CACHE_DIR"
+
+export HF_HOME="$CACHE_DIR"
+export HF_HUB_CACHE="$CACHE_DIR/hub"
+export HF_DATASETS_CACHE="$CACHE_DIR/datasets"
+export TRANSFORMERS_CACHE="$CACHE_DIR/transformers"
+export TORCH_HOME="$CACHE_DIR/torch"
+
+mkdir -p \
+    "$HF_HUB_CACHE" \
+    "$HF_DATASETS_CACHE" \
+    "$TRANSFORMERS_CACHE" \
+    "$TORCH_HOME"
 
 source "$SLURM_SUBMIT_DIR/.venv/bin/activate"
 
