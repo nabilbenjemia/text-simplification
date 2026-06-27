@@ -8,7 +8,7 @@ from datetime import datetime
 import pandas as pd
 import time
 
-BASE_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+BASE_DIR = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 
 sari = load("sari")
 bleu = load("bleu")
