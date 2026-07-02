@@ -2,6 +2,7 @@ import numpy as np
 import ast 
 from evaluate import load
 from bert_score import score as bert_score
+from easse.sari import corpus_sari
 from inference import simplify
 import os
 from datetime import datetime
@@ -27,9 +28,7 @@ def evaluate_model(tokenizer, model, model_name, model_type, df, device="cpu", m
 
     start_time = time.time()
     
-    # -------------------------
-    # build dataset FIRST
-    # -------------------------
+
     for i in range(len(df)): 
         row = df.iloc[i]
         input_sentence = row["complex"]
@@ -56,7 +55,7 @@ def evaluate_model(tokenizer, model, model_name, model_type, df, device="cpu", m
             "prediction": output
         })
 
-    predictions_dir = os.path.join(BASE_DIR, "results", "predictions")
+    predictions_dir = os.path.join(BASE_DIR, "results", "final_predictions")
     os.makedirs(predictions_dir, exist_ok=True)
 
     safe_model_name = model_name.replace("/", "_")
@@ -75,7 +74,7 @@ def evaluate_model(tokenizer, model, model_name, model_type, df, device="cpu", m
 
 
     # -------------------------
-    # SARI (BATCH - FIXED)
+    # SARI 
     # -------------------------
     sari_result = sari.compute(
         predictions=predictions,
@@ -83,9 +82,18 @@ def evaluate_model(tokenizer, model, model_name, model_type, df, device="cpu", m
         references=[[r] for r in references]
     )
     sari_score = sari_result["sari"]
+    
+    # -------------------------
+    # EASSE
+    # -------------------------
+    sari_easse_score = corpus_sari(
+        orig_sents=sources, 
+        sys_sents=predictions, 
+        refs_sents=[references]  
+    )
 
     # -------------------------
-    # BLEU (BATCH - FIXED)
+    # BLEU 
     # -------------------------
     bleu_result = bleu.compute(
         predictions=predictions,
@@ -94,7 +102,7 @@ def evaluate_model(tokenizer, model, model_name, model_type, df, device="cpu", m
     bleu_score = bleu_result["bleu"]
 
     # -------------------------
-    # BERTScore (CLEAN)
+    # BERTScore 
     # -------------------------
     P, R, F1 = bert_score(
         predictions,
@@ -106,6 +114,7 @@ def evaluate_model(tokenizer, model, model_name, model_type, df, device="cpu", m
 
     results = {
         "sari": float(sari_score),
+        "sari_easse": float(sari_easse_score),
         "bleu": float(bleu_score),
         "bertscore": float(F1.mean().item())
     }
@@ -128,13 +137,14 @@ def evaluate_model(tokenizer, model, model_name, model_type, df, device="cpu", m
     row = {
         "model": model_name,
         "sari": results["sari"],
+        "sari_easse": results["sari_easse"],
         "bleu": results["bleu"],
         "bertscore": results["bertscore"],
         "num_samples": len(df),
         "timestamp": datetime.now().isoformat()
     }
 
-    csv_path = os.path.join(BASE_DIR, "results", "summary.csv")
+    csv_path = os.path.join(BASE_DIR, "results", "final_summary.csv")
 
     if os.path.exists(csv_path):
         df_summary = pd.read_csv(csv_path)
