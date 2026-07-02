@@ -1,5 +1,5 @@
 #!/bin/bash
-#SBATCH --partition=lrz-hgx-h100-94x4
+#SBATCH --partition=lrz-v100x2
 #SBATCH --gres=gpu:1
 #SBATCH --cpus-per-task=8
 #SBATCH --mem=32G
