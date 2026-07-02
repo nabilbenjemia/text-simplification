@@ -42,7 +42,7 @@ def main(model_name, adapter_path=None):
         results = evaluate_model(
             tokenizer,
             model,
-            model_name,
+            os.path.abspath(adapter_path) if adapter_path else model_name,
             model_info["type"],
             df,
             device=device

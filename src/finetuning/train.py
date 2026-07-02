@@ -38,7 +38,8 @@ def main():
         f"./outputs/qwen3.5-lora-{config.EPOCHS}epoch-"
         f"LR{config.LR}-bs{config.BATCH_SIZE}-"
         f"gradacc{config.GRAD_ACCUM_STEPS}-"
-        f"maxlen{config.MAX_LENGTH}"
+        f"maxlen{config.MAX_LENGTH}-"
+        f"r{config.LORA_R}-alpha{config.LORA_ALPHA}-dropout{config.LORA_DROPOUT}"
     )
 
     # =========================
@@ -63,6 +64,9 @@ def main():
     logger.info(f"Epochs: {config.EPOCHS}")
     logger.info(f"Max length: {config.MAX_LENGTH}")
     logger.info(f"BF16: {config.USE_BF16}")
+    logger.info(f"LoRA R: {config.LORA_R}")
+    logger.info(f"LoRA Alpha: {config.LORA_ALPHA}")
+    logger.info(f"LoRA Dropout: {config.LORA_DROPOUT}")
 
     # =========================
     # DEVICE

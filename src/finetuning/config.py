@@ -14,7 +14,7 @@ TEST_PATH = "../../data/cochraneauto_sents_test.csv"
 # training
 BATCH_SIZE = 4
 GRAD_ACCUM_STEPS = 4
-EPOCHS = 2
+EPOCHS = 3
 LR = 5e-5
 MAX_LENGTH = 512
 
@@ -33,7 +33,7 @@ SCHEDULER_TYPE = "cosine"
 WARMUP_RATIO = 0.05
 
 # LoRA
-LORA_R = 8
-LORA_ALPHA = 16
+LORA_R = 16 
+LORA_ALPHA = 32 
 LORA_DROPOUT = 0.05
 LORA_TARGET_MODULES = ["q_proj", "k_proj", "v_proj", "o_proj"]
