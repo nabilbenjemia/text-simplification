@@ -1,189 +1,47 @@
-# Slurm Quick Reference
+# LLM Text Simplification (CLEF Shared Task)
 
-## View available partitions and node status
+Simplifying medical text (Cochrane abstracts) with small open-source LLMs. TUM practical course project for a CLEF shared task, in a team of 3. Each of us explored one approach (RAG, zero/few-shot prompting, fine-tuning) and we compared them together on a joint poster ([`docs/poster.pdf`](docs/poster.pdf)). **This repo contains my part: fine-tuning.**
 
+## What I did
+- **Model selection:** to pick a base model for fine-tuning, evaluated 8 small models zero-shot (Flan-T5 small/base/large, T5-small, SmolLM2-1.7B, Phi-3-mini, Qwen2.5-1.5B/3B) on 667 test sentences of the Cochrane-auto dataset
+- **Fine-tuning:** LoRA fine-tuning of Qwen3.5-2B with several hyperparameter settings (learning rate, epochs, LoRA rank)
+- **Evaluation pipeline:** SARI, BLEU and BERTScore
+- **Infrastructure:** training and inference as Slurm jobs on a GPU cluster
+
+## Results (test set, 667 sentences)
+
+| Model | SARI (HF evaluate) | BLEU | BERTScore |
+|---|---|---|---|
+| Qwen3.5-2B (base) | 41.4 | 0.19 | 0.934 |
+| **Qwen3.5-2B + LoRA (2 epochs, LR 5e-5)** | **47.3** | **0.29** | **0.938** |
+| Flan-T5-large (best zero-shot baseline) | 46.8 | 0.26 | 0.914 |
+
+Full numbers: [`results/summary.csv`](results/summary.csv) and [`results/final_summary.csv`](results/final_summary.csv).
+
+## Poster
+Our joint team poster, comparing all approaches. The numbers on the poster come from a separate evaluation run by a teammate, so they differ slightly from the ones above.
+
+<a href="docs/poster.pdf"><img src="docs/poster.png" alt="Team poster: LLM-Based Rephrasing for Biomedical Text" width="700"></a>
+
+## Data
+The [Cochrane-auto](https://github.com/JanB100/cochrane-auto) dataset (Bakker & Kamps, 2024) is not included here. Download it from the original repository and place the CSV files in `data/`.
+
+## Tech
+Python · PyTorch · Hugging Face Transformers · PEFT (LoRA) · Accelerate · Slurm
+
+## Project structure
+```
+src/evaluation/   model loading, inference, metrics
+src/finetuning/   dataset building and LoRA training
+results/          predictions and metric summaries
+docs/             team poster, Slurm cheat sheet
+run.sh, run_finetuning.sh, submit_jobs.sh   Slurm job scripts
+```
+
+## How to run
 ```bash
-sinfo
+pip install -r requirements.txt
+./submit_jobs.sh          # zero-shot evaluation as Slurm jobs
+./run_finetuning.sh       # LoRA fine-tuning
 ```
-
-Shows:
-
-* available partitions
-* node states (`idle`, `mix`, `alloc`, etc.)
-* available compute resources
-
-Common node states:
-
-| State   | Meaning                            |
-| ------- | ---------------------------------- |
-| `idle⭐`  | Node is free and available         |
-| `mix⭐`   | Node is partially used             |
-| `alloc` | Node is fully allocated            |
-| `drain` | Node is being taken out of service |
-| `down`  | Node is unavailable                |
-
----
-
-## Submit a job
-
-```bash
-sbatch run.slurm
-```
-
-Submits the job defined in `run.slurm` to the Slurm scheduler.
-
----
-
-## View my jobs
-
-```bash
-squeue -u $USER
-```
-
-Shows:
-
-* running jobs
-* pending jobs
-* job IDs
-* job states
-
-Common job states:
-
-| State | Meaning                    |
-| ----- | -------------------------- |
-| `PD`  | Pending (waiting in queue) |
-| `R`   | Running                    |
-| `CG`  | Completing                 |
-| `CD`  | Completed                  |
-| `F`   | Failed                     |
-
----
-
-## Inspect a job
-
-```bash
-scontrol show job <JOB_ID>
-```
-
-Displays detailed information about a job.
-
-Useful fields:
-
-```text
-JobState=RUNNING
-Reason=None
-```
-
-or
-
-```text
-JobState=PENDING
-Reason=Priority
-```
-
----
-
-## Estimate when a pending job will start
-
-```bash
-squeue --start -j <JOB_ID>
-```
-
-Shows the scheduler's estimated start time.
-
----
-
-## Monitor job output
-
-```bash
-tail -f slurm-<JOB_ID>.out
-```
-
-Streams the job log in real time.
-
-Useful for monitoring:
-
-* model downloads
-* CUDA detection
-* evaluation progress
-* errors
-
----
-
-## Cancel a job
-
-```bash
-scancel <JOB_ID>
-```
-
-Stops a running or pending job.
-
----
-
-## Check GPU availability
-
-Inside an allocated GPU job:
-
-```bash
-nvidia-smi
-```
-
-Shows:
-
-* GPU model
-* GPU memory usage
-* running GPU processes
-
----
-
-## Useful Python checks
-
-Verify that your code is using the GPU:
-
-```python
-import torch
-
-print("CUDA available:", torch.cuda.is_available())
-print("Device:", "cuda" if torch.cuda.is_available() else "cpu")
-```
-
-Expected output on a GPU node:
-
-```text
-CUDA available: True
-Device: cuda
-```
-
----
-
-# Typical Workflow
-
-## 1. Check available partitions
-
-```bash
-sinfo
-```
-
-## 2. Submit job
-
-```bash
-sbatch run.slurm
-```
-
-## 3. Monitor queue
-
-```bash
-squeue -u $USER
-```
-
-## 4. Watch logs
-
-```bash
-tail -f slurm-<JOB_ID>.out
-```
-
-## 5. Cancel if necessary
-
-```bash
-scancel <JOB_ID>
-```
+See [`docs/slurm.md`](docs/slurm.md) for a quick Slurm reference.

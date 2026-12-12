@@ -8,3 +8,5 @@ src/finetuning/__pycache__
 src/finetuning/outputs/*
 src/evaluation/__pycache__
 src/finetuning/train.log
+data/*
+!data/.gitkeep
